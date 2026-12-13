@@ -1,5 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 40" fill="none" stroke-width="3.4" stroke-linecap="round">
-  <path stroke="#0a94a0" d="M3 12C11 12 12 3 22 8S33 16 41 8"/>
-  <path stroke="#097d88" d="M3 22C11 22 12 13 22 18S33 26 41 18"/>
-  <path stroke="#16617b" d="M3 32C11 32 12 23 22 28S33 36 41 28"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 44">
+  <title>Flow past a circular cylinder</title>
+  <circle cx="25" cy="22" r="7.6" fill="#18536c"/>
+  <g fill="none" stroke-linecap="round" stroke-width="2.7">
+    <g id="upper">
+      <path d="M2 6C13 6 16 2 25 2S41 6 58 6" stroke="#37abb2"/>
+      <path d="M2 12C13 12 14 7 25 7S39 12 58 12" stroke="#098c96"/>
+      <path d="M2 18C14 18 14 12 25 12S39 18 58 18" stroke="#076d81"/>
+    </g>
+    <use href="#upper" transform="translate(0 44) scale(1 -1)"/>
+  </g>
 </svg>

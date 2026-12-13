@@ -73,7 +73,8 @@ li::marker { color: var(--accent); }
 }
 .header-inner { min-height: 76px; gap: 1.5rem; justify-content: space-between; }
 .wordmark { gap: .65rem; font-size: 1.19rem; font-weight: 700; letter-spacing: -.035em; color: var(--heading); white-space: nowrap; }
-.wordmark::before { content: ''; width: 39px; height: 36px; background: url('favicon.svg?v=coast-1') center / contain no-repeat; }
+.wordmark::before { content: ''; width: 50px; height: 38px; background: url('favicon.svg?v=cylinder-1') center / contain no-repeat; }
+:root[data-theme="dark"] .wordmark::before { filter: brightness(1.7); }
 .wordmark:hover { text-decoration: none; }
 .header-controls { gap: 2rem; }
 .site-nav { gap: clamp(1rem, 2.3vw, 2.1rem); }
@@ -239,7 +240,7 @@ figcaption { font-size: .875rem; line-height: 1.6; color: var(--muted); margin-t
 }
 @media (max-width: 440px) {
   .wordmark { font-size: 1.05rem; gap: .45rem; }
-  .wordmark::before { width: 31px; }
+  .wordmark::before { width: 39px; }
   .menu-toggle:not([hidden]) { margin-right: .25rem; }
   .news-photo-pair { grid-template-columns: 1fr; gap: 1.4rem; }
 }
