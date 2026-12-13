@@ -15,14 +15,14 @@
 .identity, .intro-copy { position: relative; z-index: 1; }
 .identity { align-self: end; }
 .identity h1 {
-  font-size: clamp(2.9rem, 4.75vw, 3.95rem);
+  font-size: clamp(2.5rem, 3.85vw, 3.2rem);
   line-height: 1.08;
   letter-spacing: -.045em;
-  margin-bottom: 1rem;
+  margin-bottom: .8rem;
 }
 
-.role { color: var(--accent); font-size: 1.21rem; font-weight: 600; line-height: 1.45; letter-spacing: -.015em; }
-.university { margin-top: .22rem; font-size: 1.09rem; color: var(--muted); }
+.role { color: var(--accent); font-size: 1.05rem; font-weight: 600; line-height: 1.45; letter-spacing: -.015em; }
+.university { margin-top: .22rem; font-size: 1rem; color: var(--muted); }
 .intro-copy { align-self: start; margin-top: 1.3rem; font-size: 1.055rem; line-height: 1.78; }
 .intro-copy p a { font-weight: 550; }
 .portrait {
@@ -101,7 +101,7 @@
   .intro-layout { column-gap: 1.6rem; }
   .profile-links { column-gap: .9rem; }
   .profile-links a { font-size: .875rem; }
-  .role { font-size: 1.125rem; }
+  .role { font-size: 1rem; }
   .intro-copy { font-size: 1rem; }
 }
 @media (max-width: 760px) {
@@ -114,9 +114,8 @@
     background-position: 40% center;
   }
   .identity { text-align: center; margin-top: 1.4rem; }
-  .identity h1 { font-size: clamp(2.25rem, 8.1vw, 2.95rem); margin-bottom: .7rem; }
+  .identity h1 { font-size: clamp(2rem, 7vw, 2.5rem); margin-bottom: .65rem; }
   .role { text-wrap: balance; }
-  .university { font-size: 1rem; }
   .intro-copy { margin-top: 1.1rem; }
   .profile-links { margin-top: 1.15rem; justify-content: center; gap: .45rem 1.25rem; }
   .home-research, .background-grid, .service { padding-block: 2rem; }

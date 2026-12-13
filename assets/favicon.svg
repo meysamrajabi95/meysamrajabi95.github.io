@@ -1,12 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 44">
-  <title>Flow past a circular cylinder</title>
-  <circle cx="25" cy="22" r="7.6" fill="#18536c"/>
-  <g fill="none" stroke-linecap="round" stroke-width="2.7">
-    <g id="upper">
-      <path d="M2 6C13 6 16 2 25 2S41 6 58 6" stroke="#37abb2"/>
-      <path d="M2 12C13 12 14 7 25 7S39 12 58 12" stroke="#098c96"/>
-      <path d="M2 18C14 18 14 12 25 12S39 18 58 18" stroke="#076d81"/>
-    </g>
-    <use href="#upper" transform="translate(0 44) scale(1 -1)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 42">
+  <title>Alternating vortices shed behind a circular cylinder</title>
+  <circle cx="11" cy="21" r="9" fill="#174962"/>
+  <g fill="none" stroke-linecap="round" stroke-width="3.3">
+    <path stroke="#078e98" d="M3 10C14 2 19 15 29 8C37 2 45 6 43 14C41 22 30 20 31 14C31 10 36 10 37 13"/>
+    <path stroke="#175972" d="M3 32C18 43 24 20 39 31C48 39 58 35 57 27C56 20 45 20 45 27C45 31 50 32 51 28"/>
+    <path stroke="#078e98" d="M49 15C57 21 61 4 71 6C80 8 78 20 70 19C64 18 65 11 69 11C71 11 72 13 71 14"/>
+    <path stroke="#175972" d="M63 30C68 25 73 25 78 28"/>
   </g>
 </svg>
