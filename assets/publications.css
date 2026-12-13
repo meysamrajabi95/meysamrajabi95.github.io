@@ -1,0 +1,131 @@
+.publication-heading,
+.publication-sections {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .5rem 1.75rem;
+  font-size: .9375rem;
+  font-weight: 550;
+}
+
+.publication-heading {
+  justify-content: space-between;
+}
+
+.publication-heading .page-title {
+  margin-bottom: 0;
+}
+
+.publication-heading a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .25em;
+}
+
+.publication-sections {
+  margin-top: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.publication-sections a {
+  padding-block: .25rem;
+}
+
+.bibliography-section {
+  margin-top: 2.5rem;
+}
+
+.bibliography-section h2 {
+  margin-bottom: 0;
+  border: 0;
+  padding-bottom: 0;
+}
+
+.bibliography-section h2::after {
+  content: none;
+}
+
+.bibliography {
+  padding-left: 1.6rem;
+}
+
+.bibliography > li {
+  margin: 0;
+  padding: 1.35rem 0 1.35rem .45rem;
+}
+
+.bibliography > li + li {
+  border-top: 1px solid var(--line);
+}
+
+.bibliography > li::marker {
+  color: var(--muted);
+  font-size: .9375rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.publication h3 {
+  font-weight: 650;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  margin-bottom: .3rem;
+}
+
+.publication-citation {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--text);
+}
+
+.publication-actions {
+  margin-top: .7rem;
+  gap: .5rem;
+}
+
+.publication .pill,
+.publication .copy-citation {
+  font-size: .875rem;
+  min-height: 2rem;
+  padding: .25rem .75rem;
+}
+
+.publication .status {
+  font-size: .8125rem;
+}
+
+.publication .disclosure-content p {
+  font-size: 1rem;
+  line-height: 1.75;
+  max-width: 80ch;
+}
+
+.publication pre {
+  font-size: .875rem;
+}
+
+.publication:target h3,
+.publication-sections a:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 42rem) {
+  .publication-sections {
+    column-gap: 1rem;
+    row-gap: .125rem;
+  }
+
+  .publication h3 {
+    font-size: 1rem;
+  }
+
+  .bibliography-section {
+    margin-top: 1.75rem;
+  }
+}
+
+@media print {
+  .publication-sections {
+    display: none;
+  }
+}

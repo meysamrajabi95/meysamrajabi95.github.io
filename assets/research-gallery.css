@@ -1,14 +1,14 @@
 /* Card layout adapted from Bernat Font's research gallery.
    The MIT license is in licenses/bernat-font.txt. */
-.research-index {
-  padding-top: 2rem;
+.research-index .page-title,
+.topic-gallery {
+  padding-inline: 1rem;
 }
 
 .topic-gallery {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 2rem;
-  padding-inline: 1rem;
 }
 
 .topic-card {
@@ -18,7 +18,7 @@
   background: var(--panel);
   border: 1px solid var(--line);
   border-radius: 12px;
-  box-shadow: 0 1px 2px rgb(0 0 0 / 4%), 0 6px 20px rgb(0 0 0 / 5%);
+  box-shadow: 0 3px 12px rgb(14 55 74 / 4%);
 }
 
 .topic-card:is(:hover, :focus-visible) {
@@ -31,6 +31,11 @@
   place-items: center;
   height: 150px;
   padding: 1rem 1rem 0;
+  background: #fff;
+}
+
+:root[data-theme="dark"] .topic-image {
+  box-shadow: 0 .85rem 0 #fff;
 }
 
 .topic-image img {
@@ -42,6 +47,7 @@
 
 .topic-image-wide {
   height: auto;
+  min-height: 150px;
 }
 
 .topic-image-wide img {
@@ -67,13 +73,10 @@
   margin: 0 0 .5rem;
   padding: 0;
   border: 0;
-  font-size: 1.05rem;
-  font-weight: 700;
+  font-family: inherit;
+  font-size: 1.18rem;
+  font-weight: 650;
   line-height: 1.45;
-}
-
-.topic-caption h2::after {
-  content: none;
 }
 
 .topic-card:is(:hover, :focus-visible) h2 {

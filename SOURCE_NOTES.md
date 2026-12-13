@@ -14,7 +14,7 @@ Source reviewed: October 26, 2026. These notes support future editing; they are 
 
 - The restyled homepage preserves the Google homepage's biography, profile/contact details, education, interests, full methods descriptions, and academic service. The live Google homepage was checked again on October 26, 2026, and matched the initial source snapshot.
 - Research, publications, teaching, and news now have separate static pages. Wake dynamics leads the research page, followed by vortex-induced vibration and flow sensing.
-- The public source identifies Meysam Rajabi as a PhD student, not a graduate or faculty member.
+- Meysam Rajabi confirmed his current status as a PhD candidate on December 12, 2026. The 2022 start date refers to the doctoral program.
 - The three wake manuscripts retain the source labels “Under submission” or “Under review.” Their full abstracts remain available in expandable sections.
 - The source publication list gives “Ersegun Deniz” for the final author of the 2023 INTNAM entry. This was preserved rather than silently changing the bibliographic record; check the proceedings before correcting it.
 - The footer's incorrect `mailto:raajjabi@gmail.com` was replaced by the matching address `mailto:rajabimcr@gmail.com`, which is confirmed by the source homepage's contact block.
