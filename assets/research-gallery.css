@@ -1,106 +1,41 @@
-/* Card layout adapted from Bernat Font's research gallery.
-   The MIT license is in licenses/bernat-font.txt. */
-.research-index .page-title,
-.topic-gallery {
-  padding-inline: 1rem;
-}
-
-.topic-gallery {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 2rem;
-}
-
-.topic-card {
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
+/* Shared research cards on Home and Research. */
+.areas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.6rem; }
+.area {
+  display: block;
   background: var(--panel);
   border: 1px solid var(--line);
   border-radius: 12px;
-  box-shadow: 0 3px 12px rgb(14 55 74 / 4%);
+  overflow: hidden;
+  padding-bottom: 1.5rem;
 }
-
-.topic-card:is(:hover, :focus-visible) {
-  text-decoration: none;
-  box-shadow: 0 2px 4px rgb(0 0 0 / 5%), 0 14px 32px rgb(0 0 0 / 12%);
-}
-
-.topic-image {
+.area-image {
   display: grid;
   place-items: center;
-  height: 150px;
-  padding: 1rem 1rem 0;
-  background: #fff;
+  height: clamp(142px, 13.5vw, 176px);
+  padding: 1.2rem 1.35rem .5rem;
+  background: white;
 }
-
-:root[data-theme="dark"] .topic-image {
-  box-shadow: 0 .85rem 0 #fff;
-}
-
-.topic-image img {
-  width: 100%;
-  height: 100%;
-  min-height: 0;
-  object-fit: contain;
-}
-
-.topic-image-wide {
-  height: auto;
-  min-height: 150px;
-}
-
-.topic-image-wide img {
-  width: 68%;
-  height: auto;
-}
-
-/* Enlarge the original image area by 15%, up to the width of the card. */
-#flow-sensing .topic-image {
-  height: calc(1rem + (150px - 1rem) * 1.15);
-  padding-inline: 0;
-}
-
-#flow-sensing .topic-image img {
-  width: min(100%, calc((100% - 2rem) * 1.15));
-}
-
-.topic-caption {
-  padding: 1.5rem 1.5rem 2.25rem;
-}
-
-.topic-caption h2 {
-  margin: 0 0 .5rem;
-  padding: 0;
-  border: 0;
-  font-family: inherit;
-  font-size: 1.18rem;
-  font-weight: 650;
-  line-height: 1.45;
-}
-
-.topic-card:is(:hover, :focus-visible) h2 {
-  color: var(--accent);
-}
-
-.topic-caption p {
-  color: var(--muted);
-  font-size: 1rem;
-  line-height: 1.6;
-}
-
+.area-image img { width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+.area :is(h2, h3, p) { padding-inline: 1.4rem; }
+.area :is(h2, h3) { font-family: inherit; font-weight: 650; line-height: 1.45; letter-spacing: -.018em; margin-block: .9rem .4rem; font-size: 1.2rem; }
+.area p { color: var(--muted); line-height: 1.6; }
+.area:is(:hover, :focus-visible) { text-decoration: none; border-color: var(--active); box-shadow: 0 7px 22px rgb(15 61 78 / 8%); }
+.area:is(:hover, :focus-visible) :is(h2, h3) { color: var(--accent); }
 @media (prefers-reduced-motion: no-preference) {
-  .topic-card {
-    transition: transform .3s ease, box-shadow .3s ease;
-  }
-
-  .topic-card:is(:hover, :focus-visible) {
-    transform: translateY(-4px);
-  }
+  .area { transition: border-color .2s, box-shadow .2s, transform .2s; }
+  .area:hover { transform: translateY(-3px); }
 }
 
-@media (max-width: 768px) {
-  .topic-gallery {
-    grid-template-columns: 1fr;
-  }
+@media (max-width: 1000px) {
+  .areas { gap: 1rem; }
+  .area :is(h2, h3, p) { padding-inline: 1rem; }
+}
+@media (max-width: 850px) {
+  .area :is(h2, h3) { font-size: 1.075rem; }
+}
+@media (max-width: 760px) {
+  .areas { grid-template-columns: minmax(0, 1fr); }
+  .area-image { height: 166px; }
+  .area :is(h2, h3, p) { padding-inline: 1.25rem; }
+  .area :is(h2, h3) { font-size: 1.175rem; }
 }
