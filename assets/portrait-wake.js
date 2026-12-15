@@ -200,7 +200,7 @@
 
   const portrait = document.querySelector('.portrait');
   const canvas = portrait.querySelector('.portrait-wake');
-  const button = portrait.querySelector('.wake-toggle');
+  const button = document.querySelector('.intro .wake-toggle');
   const ctx = canvas.getContext('2d');
   if (!ctx || !window.DecompressionStream) return;
 
