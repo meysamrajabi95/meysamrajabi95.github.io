@@ -53,6 +53,12 @@ The form has one comment field, with names and email addresses optional. The pag
 
 On November 8, 2026, the user supplied the title “Free vibration and energy exchange near a moving ridge train” and requested the status “Under submission.” It appears first under Manuscripts in progress. The exact title and author line (Meysam Rajabi and Ersegun D. Gedikli) were verified against the local manuscript dated October 30, 2026. The entry includes an unpublished BibTeX citation; no intended journal, abstract, or document link was added.
 
+## Homepage cylinder wake
+
+The portrait animation uses a two-dimensional lattice Boltzmann simulation of flow past a fixed circular cylinder at Re = 165, generated for this website. The cylinder spans 36 grid cells in a domain 22 diameters long and 12 diameters wide. The simulation uses a uniform inlet, a convective outlet, periodic transverse boundaries and a no-slip cylinder. The transverse velocity two diameters downstream gave a shedding period of about 5.05 D/U.
+
+`assets/cylinder-flow.bin` contains 16 velocity and vorticity fields from a half cycle and the starting positions of the tracers. `assets/portrait-wake.js` reflects the fields for the other half cycle, interpolates between frames and moves tracers from 36 upstream sources. The display compresses the wake progressively downstream to fit the page. The colors, playback speed and spacing are illustrative. The animation is independent of the data in the research papers.
+
 ## Style revision
 
 The user requested a style similar to https://b-fg.github.io/publications. The new styles use Inter typography, a light neutral header, cyan accents, compact numbered publication lists, and colored publication controls. The implementation is original; no reference-site scientific content, branding, or citation metrics were copied. The homepage content remains from Meysam's Google site.

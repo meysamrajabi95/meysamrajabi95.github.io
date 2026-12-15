@@ -15,9 +15,10 @@
   <link rel="icon" href="assets/favicon.svg?v=wake-1" type="image/svg+xml">
   <script src="assets/theme.js"></script>
   <link rel="stylesheet" href="assets/style.css?v=wake-1">
-  <link rel="stylesheet" href="assets/home.css?v=profile-2">
+  <link rel="stylesheet" href="assets/home.css?v=portrait-wake-1">
   <link rel="stylesheet" href="assets/research-gallery.css?v=areas-1">
   <script src="assets/site.js" defer></script>
+  <script src="assets/portrait-wake.js" defer></script>
 </head>
 <body data-page="home">
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -40,7 +41,14 @@
           <p class="university">University of Hawaiʻi at Mānoa</p>
         </div>
         <div class="portrait">
+          <canvas class="portrait-wake" aria-hidden="true" hidden></canvas>
           <img src="assets/images/meysam-rajabi.jpg" width="1280" height="1049" alt="Meysam Rajabi" fetchpriority="high">
+          <button class="wake-toggle" type="button" aria-label="Pause flow animation" hidden>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+              <path class="pause" d="M4 3h2.7v10H4zM9.3 3H12v10H9.3z"/>
+              <path class="play" d="M4 2.2 13.5 8 4 13.8z"/>
+            </svg>
+          </button>
         </div>
         <div class="intro-copy">
           <p>I study wake dynamics and fluid–structure interaction, with a focus on hydrodynamic forces, vortex-induced vibration, and flow sensing. I work with Professor <a href="https://www.soest.hawaii.edu/ore/people/faculty/deniz-gedikli/">Deniz Gedikli</a> at <a href="https://www.fsilab.org/">FSINLD</a>, where I combine computational fluid dynamics, experiments, and data analysis.</p>
