@@ -95,6 +95,23 @@
 }
 .profile-links a:hover { color: var(--accent); }
 .profile-links svg { width: 18px; height: 18px; flex-shrink: 0; }
+.profile-links .cv-link {
+  grid-column: 1 / -1;
+  justify-self: center;
+  flex-direction: row;
+  color: var(--accent);
+}
+.profile-links .cv-link:hover { text-decoration: underline; }
+@container (min-width: 33rem) {
+  .profile-links { column-gap: 5.5cqi; }
+  .profile-links .cv-link {
+    grid-column: 4;
+    grid-row: 1 / 3;
+    align-self: center;
+    padding-left: 5.5cqi;
+    border-left: 1px solid var(--line);
+  }
+}
 
 .work-overview, .background-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; }
 .work-overview { padding-block: 2.35rem; }
