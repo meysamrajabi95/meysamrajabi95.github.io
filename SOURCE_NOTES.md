@@ -57,9 +57,17 @@ The four studies by Meysam Rajabi and Ersegun D. Gedikli link to their entries o
 
 The older Google Site images `wake-ridges.png`, `wake-recovery.png` and `wake-successive.png` remain available at their original addresses. The new viewer opens directly from each figure and provides a link to the full-resolution render.
 
+## Vortex-induced vibrations
+
+The VIV page uses the authors’ original figure PDFs from the revised manuscript of [Piezoelectric Modulation of In-Line and Cross-Flow Vortex-Induced Vibrations of a Flexible Cylinder](https://doi.org/10.1016/j.jfluidstructs.2026.104733) by Meysam Rajabi, Ersegun D. Gedikli and Jason M. Dahl. Figures 2, 10, 11, 16, 18, 20 and 22 were rendered to PNG at 2020–2220 pixels wide. Only blank side margins were omitted from Figures 11, 16 and 18.
+
+The motion comparisons use the in-line orientation (Case II) at nominal reduced velocities 3.75 and 5.5 with 46 Hz open-loop actuation. The experiments measured the response. The simulations prescribed those measurements to obtain the corresponding flow and force histories. The links to the earlier conference work are separate from the journal article.
+
+The opening animation uses one cycle from the same two-dimensional spring-mounted cylinder model as the Research overview illustration. It uses 96 velocity fields at Re = 140. The colored field shows opposite signs of vorticity, and short trails follow the computed velocities. The playback speed, spring and reference outlines are illustrative. The flexible-cylinder results start below the introduction. The original Google Site GIF remains available at `assets/images/viv-cylinder.gif`.
+
 ## Research and News enrichment
 
-The other research pages include the original `research-sensing.jpg` and `viv-cylinder.gif` from the public Google site. The VIV animation illustrates the topic independently of the flexible-cylinder paper. Visitors can hide it, and it starts hidden when reduced motion is requested.
+The flow sensing page includes the original `research-sensing.jpg` from the public Google site. The introductory animations on the other two research pages include playback controls and start paused for visitors who prefer reduced motion.
 
 The sensing description is supported by the published article https://doi.org/10.1016/j.oceaneng.2026.127988, including the Re = 200 configuration, inverse-model comparison, sparse sensor test, and limits of extrapolation. No effectiveness claim was added for piezoelectric control beyond the established scope of that paper.
 

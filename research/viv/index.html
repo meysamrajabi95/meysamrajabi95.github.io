@@ -4,19 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <title>Vortex-induced vibration | Meysam Rajabi</title>
-  <meta name="description" content="Meysam Rajabi studies how vortex shedding, fluid forces, and structural motion interact in slender marine structures.">
+  <title>Vortex-induced vibrations | Meysam Rajabi</title>
+  <meta name="description" content="Meysam Rajabi studies how the same piezoelectric input can suppress or amplify vortex-induced vibrations of a flexible cylinder, using water-channel measurements and three-dimensional flow simulations.">
   <link rel="canonical" href="https://meysamrajabi95.github.io/research/viv/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Vortex-induced vibration | Meysam Rajabi">
-  <meta property="og:description" content="Meysam Rajabi studies how vortex shedding, fluid forces, and structural motion interact in slender marine structures.">
+  <meta property="og:title" content="Vortex-induced vibrations | Meysam Rajabi">
+  <meta property="og:description" content="Meysam Rajabi studies how the same piezoelectric input can suppress or amplify vortex-induced vibrations of a flexible cylinder, using water-channel measurements and three-dimensional flow simulations.">
   <meta property="og:url" content="https://meysamrajabi95.github.io/research/viv/">
-  <meta property="og:image" content="https://meysamrajabi95.github.io/assets/images/viv-cylinder.gif">
+  <meta property="og:image" content="https://meysamrajabi95.github.io/assets/images/viv/spring-wake.webp">
   <link rel="icon" href="../../assets/favicon.svg?v=wake-1" type="image/svg+xml">
   <script src="../../assets/theme.js"></script>
-  <link rel="stylesheet" href="../../assets/style.css?v=wake-1">
+  <link rel="stylesheet" href="../../assets/style.css?v=fsi-1">
+  <link rel="stylesheet" href="../wake-dynamics/studies.css?v=1">
+  <script src="../wake-dynamics/figures.js?v=1" defer></script>
   <script src="../../assets/site.js" defer></script>
-  <script src="../../assets/research.js" defer></script>
+  <script src="../../assets/research.js?v=fsi-1" defer></script>
 </head>
 <body data-page="research">
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -33,27 +35,177 @@
   <main class="container page-content" id="main">
   <nav class="back-link" aria-label="Research navigation"><a href="../">All research</a></nav>
 <section class="research-area" id="viv" aria-labelledby="viv-title">
-  <h1 class="page-title" id="viv-title">Vortex-induced vibration</h1>
-  <div class="research-topic-layout">
+  <h1 class="page-title" id="viv-title">Vortex-induced vibrations</h1>
+  <div class="fsi-intro">
     <div>
-      <p>When water flows past a cylinder, vortices shed from alternating sides and exert fluctuating forces on it. If the cylinder can move, those forces can drive vibration. The motion then changes when and where the next vortices form. I study how this interaction sets the amplitude and frequency of motion, both along the current and across it.</p>
-      <p>For slender marine structures, repeated vibration can contribute to fatigue. I use simulations and experiments to connect the motion of a structure with the forces on it and the wake it leaves behind. One question that guides this work is how changing the structural response can limit vibration.</p>
+      <p class="fsi-question">What makes a cylinder vibrate in a steady current?</p>
+      <p>As water flows past a cylinder, vortices detach from alternating sides. The changing pressure pushes the cylinder back and forth. Its motion changes when the next vortices form. Over time, these vortex-induced vibrations (VIV) can contribute to fatigue in marine risers and cables.</p>
     </div>
-    <figure class="research-figure animation-figure">
-      <details class="research-animation" open>
-        <summary>Oscillating-cylinder wake <span class="animation-hide">Hide animation</span><span class="animation-show">Show animation</span></summary>
-        <img src="../../assets/images/viv-cylinder.gif" width="311" height="205" alt="Animation of vortex shedding behind an oscillating cylinder">
-      </details>
-      <figcaption>Vortices form near the oscillating cylinder and travel downstream. The animation illustrates how the wake evolves during the motion.</figcaption>
+    <figure class="fsi-figure">
+      <div class="fsi-motion">
+        <video id="fsi-loop" width="864" height="480" muted loop playsinline controls preload="none"
+               poster="../../assets/images/viv/spring-wake.webp" src="../../assets/images/viv/spring-wake.mp4"
+               aria-label="A cylinder on a spring oscillates across the current as vortices of opposite rotation travel downstream.">
+          <a href="../../assets/images/viv/spring-wake.gif">View the animated GIF</a>
+        </video>
+        <button class="fsi-toggle" type="button" aria-controls="fsi-loop" aria-label="Play animation" hidden>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+            <path class="pause" d="M4 3h2.7v10H4zM9.3 3H12v10H9.3z"/>
+            <path class="play" d="M4 2.2 13.5 8 4 13.8z"/>
+          </svg>
+        </button>
+      </div>
+      <figcaption>
+        <span>This illustration shows a spring-mounted cylinder in cross-flow motion. Teal and red indicate opposite directions of rotation.</span>
+        <a href="../../assets/images/viv/spring-wake.gif" target="_blank" rel="noopener">Open GIF ↗</a>
+      </figcaption>
     </figure>
+    <p>In <a href="#viv-paper">a study with Ersegun D. Gedikli and Jason M. Dahl</a>, I investigated whether piezoelectric patches inside a flexible cylinder could reduce its vibration. We found that the same electrical input could reduce vibration at one flow speed and amplify it at another.</p>
   </div>
 </section>
 
-<section class="research-area research-methods" aria-labelledby="research-methods-title">
-  <h2 id="research-methods-title">Examples from my work</h2>
-  <p>In <a href="../../publications/#Rajabi2026Piezoelectric">a study of a flexible cylinder</a>, we examined how piezoelectric actuation changes its in-line and cross-flow vibrations.</p>
-  <p>In <a href="../../publications/#Rajabi2023ForcedMotion">prescribed-motion simulations</a>, we specified the cylinder’s motion so we could study the wake produced by a known trajectory. Related work compared <a href="../../publications/#Mingels2023WakeModes">two- and three-dimensional wake patterns and forces</a>.</p>
+<nav class="study-index" aria-label="Topics on this page">
+  <a href="#experiment"><span>01</span> Experiment</a>
+  <a href="#bending-modes"><span>02</span> Bending modes</a>
+  <a href="#suppression"><span>03</span> Suppression</a>
+  <a href="#amplification"><span>04</span> Amplification</a>
+</nav>
+
+<div class="fsi-studies">
+    <article id="experiment" aria-labelledby="experiment-title">
+      <div class="study-story">
+        <p class="study-case"><span>01</span> Water-channel experiment</p>
+        <h2 id="experiment-title">How did we measure vibration along the cylinder?</h2>
+        <p>We tested a flexible cylinder in a recirculating water channel. Two cameras tracked 21 markers along its length at 150 frames per second. This let us measure motion <strong>along the current (in-line)</strong> and <strong>across it (cross-flow)</strong> at the same time.</p>
+        <p>The cylinder was 40 diameters long. We bonded two piezoelectric patches to its internal beam, one at a quarter of the span and the other at three quarters. Applying a voltage made the patches bend the beam. We tested two orientations so we could excite bending in either direction.</p>
+        <p>To compare flow speeds, we used the nominal reduced velocity. It tells us how many cylinder diameters the current travels during one natural period of vibration in still water. Our tests covered reduced velocities from 3 to 13.</p>
+      </div>
+      <div class="study-figures">
+        <figure>
+          <img src="../../assets/images/viv/channel.png" width="2180" height="947" alt="Plan and front views of the channel, actuator positions on the internal beam, and a camera image of the marked cylinder." loading="lazy" decoding="async">
+          <figcaption>
+            <span><strong>Fig. 2</strong> Water flows from left to right in the plan view. The front view shows the two patches in red. The white dots in the photograph are the tracking markers.</span>
+            <a class="enlarge" href="../../assets/images/viv/channel.png" target="_blank" rel="noopener" aria-label="Enlarge the water-channel setup">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg>
+            </a>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="../../assets/images/viv/unactuated-motion.png" width="2180" height="975" alt="Figure-eight paths along the cylinder, displacement histories in two directions, and midspan frequency spectra." loading="lazy" decoding="async">
+          <figcaption>
+            <span><strong>Fig. 10</strong> With the patches off at a reduced velocity of 3.75, the cylinder moved in-line twice during each cross-flow cycle, tracing a figure eight.</span>
+            <a class="enlarge" href="../../assets/images/viv/unactuated-motion.png" target="_blank" rel="noopener" aria-label="Enlarge the measured cylinder motion">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg>
+            </a>
+          </figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article id="bending-modes" aria-labelledby="modes-title">
+      <div class="study-story">
+        <p class="study-case"><span>02</span> In-line orientation · Patches off</p>
+        <h2 id="modes-title">What can a measurement at the midpoint miss?</h2>
+        <p>We first examined how the cylinder vibrated with the patches switched off. In the first bending mode, the cylinder bows in one direction and moves most near its midpoint. In the second mode, the two halves bend in opposite directions, leaving the midpoint nearly still.</p>
+        <p>At a reduced velocity of 3.75, the first mode dominated both directions. At 4.25, <strong>the in-line motion shifted to the second mode</strong> while the cross-flow motion kept its first-mode shape.</p>
+        <p>A sensor at the midpoint alone would have suggested that the in-line vibration had almost stopped. Tracking the full span showed that the cylinder was still moving on either side of the midpoint.</p>
+      </div>
+      <div class="study-figures">
+        <figure>
+          <img src="../../assets/images/viv/bending-modes.png" width="2020" height="2491" alt="The in-line profiles change from one broad lobe to two lobes with a node at midspan. The cross-flow profiles retain a single lobe." loading="lazy" decoding="async">
+          <figcaption>
+            <span><strong>Fig. 11</strong> The upper and lower rows show reduced velocities of 3.75 and 4.25. The first two columns show in-line and cross-flow motion. The plots on the right trace the paths at the three marked positions.</span>
+            <a class="enlarge" href="../../assets/images/viv/bending-modes.png" target="_blank" rel="noopener" aria-label="Enlarge the bending modes and motion paths">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg>
+            </a>
+          </figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article id="suppression" aria-labelledby="suppression-title">
+      <div class="study-story">
+        <p class="study-case"><span>03</span> Reduced velocity 3.75 · 46 Hz</p>
+        <h2 id="suppression-title">When did the patches reduce vibration?</h2>
+        <p>We activated the patches at 46 Hz with the cylinder oriented for in-line bending. We kept this frequency fixed throughout the water-channel tests and used no feedback from the cylinder’s motion.</p>
+        <p>At a reduced velocity of 3.75, <strong>the cross-flow amplitude fell by up to 75%</strong> and the in-line motion nearly disappeared. The large figure-eight paths contracted to short, nearly vertical paths.</p>
+        <p>To examine the wake, we used the measured cylinder motion as the input to three-dimensional flow simulations. This let us calculate the fluid forces along the span and follow individual vortices downstream.</p>
+        <p>Vortices still formed on alternating sides of the cylinder. At midspan, the simulated lift coefficient fluctuated by about ±0.5 with the patches on, compared with ±1.7 with them off.</p>
+        <p>The timing of the forces also mattered. When a force acts in the direction of motion, it supplies energy to the cylinder. At 3.75, the component of lift in phase with the cylinder’s velocity weakened along much of the span.</p>
+      </div>
+      <div class="study-figures">
+        <figure>
+          <img src="../../assets/images/viv/suppression.png" width="2055" height="1377" alt="Black figure-eight paths with the patches off shrink to small red paths when the patches are activated." loading="lazy" decoding="async">
+          <figcaption>
+            <span><strong>Fig. 16</strong> Measured motion at 3.75. The red traces show how far the cylinder moved with the patches on. The black traces show the same locations with the patches off.</span>
+            <a class="enlarge" href="../../assets/images/viv/suppression.png" target="_blank" rel="noopener" aria-label="Enlarge the measured reduction in vibration">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg>
+            </a>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="../../assets/images/viv/wake-suppression.png" width="2220" height="1283" alt="Midspan vorticity snapshots before and after actuation with histories of motion, drag and lift. The red force histories have smaller fluctuations." loading="lazy" decoding="async">
+          <figcaption>
+            <span><strong>Fig. 20</strong> Simulated wake at midspan with the patches off (a) and on (b). Red and blue mark opposite signs of vorticity. The bottom two plots in (c) show the drop in drag and lift fluctuations.</span>
+            <a class="enlarge" href="../../assets/images/viv/wake-suppression.png" target="_blank" rel="noopener" aria-label="Enlarge the simulated wake at reduced velocity 3.75">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg>
+            </a>
+          </figcaption>
+        </figure>
+      </div>
+    </article>
+
+    <article id="amplification" aria-labelledby="amplification-title">
+      <div class="study-story">
+        <p class="study-case"><span>04</span> Reduced velocity 5.5 · 46 Hz</p>
+        <h2 id="amplification-title">What changed at a higher flow speed?</h2>
+        <p>At a reduced velocity of 5.5, the cylinder initially moved mostly across the current. When we activated the patches, <strong>the cross-flow amplitude increased from 0.26 to 0.40 cylinder diameters</strong>. The in-line motion also grew, and its dominant frequency returned to twice the cross-flow frequency.</p>
+        <p>The simulations showed a change in the direction of vortex shedding. With the patches off, the vortices formed a row nearly parallel to the current. With the patches on, the near wake tilted by about 45°. The lift fluctuations remained large in both cases.</p>
+        <p>At 5.5, the components of lift and drag in phase with the cylinder’s velocity grew stronger and extended over more of its length. This change was consistent with the larger vibrations measured in the channel.</p>
+        <p>We tested four flow speeds with the patches active in this orientation. The opposite outcomes at 3.75 and 5.5 show why vibration control needs to account for how the cylinder is already moving.</p>
+      </div>
+      <div class="study-figures">
+        <figure>
+          <img src="../../assets/images/viv/amplification.png" width="2055" height="1377" alt="The wider red displacement profiles show larger amplitudes with the patches active. The paths on the right develop a pronounced tilt." loading="lazy" decoding="async">
+          <figcaption>
+            <span><strong>Fig. 18</strong> Measured motion at 5.5. The red paths with the patches on extend farther in both directions than the black paths with the patches off.</span>
+            <a class="enlarge" href="../../assets/images/viv/amplification.png" target="_blank" rel="noopener" aria-label="Enlarge the measured increase in vibration">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg>
+            </a>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="../../assets/images/viv/wake-amplification.png" width="2220" height="1283" alt="The vortex street changes from nearly horizontal in the top sequence to inclined in the lower sequence. Motion and force histories appear at right." loading="lazy" decoding="async">
+          <figcaption>
+            <span><strong>Fig. 22</strong> The six snapshots in each group show the midspan wake at successive instants. Compare the direction of the vortices just behind the cylinder with the patches off (a) and on (b).</span>
+            <a class="enlarge" href="../../assets/images/viv/wake-amplification.png" target="_blank" rel="noopener" aria-label="Enlarge the simulated wake at reduced velocity 5.5">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg>
+            </a>
+          </figcaption>
+        </figure>
+      </div>
+    </article>
+</div>
+
+<section class="research-area" id="viv-paper" aria-labelledby="research-methods-title">
+  <h2 class="study-methods" id="research-methods-title">Paper and related work</h2>
+  <p class="study-paper">
+    <a href="https://doi.org/10.1016/j.jfluidstructs.2026.104733" target="_blank" rel="noopener">Piezoelectric Modulation of In-Line and Cross-Flow Vortex-Induced Vibrations of a Flexible Cylinder ↗</a>
+    <span>Meysam Rajabi, Ersegun D. Gedikli and Jason M. Dahl · <em>Journal of Fluids and Structures</em> (2026)</span>
+  </p>
+  <p>Figures 2, 10, 11, 16, 18, 20 and 22 come from this study. The <a href="../../publications/#Rajabi2026Piezoelectric">publication entry</a> includes the citation and BibTeX.</p>
+  <p>In related work, we used <a href="../../publications/#Rajabi2023ForcedMotion">prescribed cylinder motion</a> to investigate when three-dimensional effects emerge. We compared <a href="../../publications/#Mingels2023WakeModes">wake patterns and forces in two and three dimensions</a> and examined <a href="../../publications/#Rajabi2023ComplexVIV">three-dimensional wakes during complex vibrations</a>.</p>
 </section>
+
+<dialog class="figure-viewer" aria-labelledby="figure-caption">
+  <div class="viewer-controls">
+    <a target="_blank" rel="noopener">Original ↗</a>
+    <button class="viewer-zoom" type="button" aria-controls="figure-detail">Zoom in</button>
+    <button class="viewer-close" type="button" autofocus>Close <span aria-hidden="true">×</span></button>
+  </div>
+  <div id="figure-detail" tabindex="0" role="region" aria-label="Figure detail"><img alt=""></div>
+  <p id="figure-caption"></p>
+</dialog>
   </main>
   <footer class="site-footer">
     <div class="container">
