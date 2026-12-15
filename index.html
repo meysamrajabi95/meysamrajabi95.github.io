@@ -15,7 +15,7 @@
   <link rel="icon" href="assets/favicon.svg?v=mark-2" type="image/svg+xml">
   <script src="assets/theme.js"></script>
   <link rel="stylesheet" href="assets/style.css?v=type-1">
-  <link rel="stylesheet" href="assets/home.css?v=type-1">
+  <link rel="stylesheet" href="assets/home.css?v=selected-1">
   <script src="assets/site.js" defer></script>
   <script src="assets/portrait-wake.js?v=3" defer></script>
 </head>
@@ -87,14 +87,30 @@
     </section>
 
     <div class="container">
-      <section class="home-research" aria-labelledby="interests-title">
-        <h2 id="interests-title">Research interests</h2>
-        <ul class="interest-links">
-          <li><a href="research/">Fluid–structure interactions</a></li>
-          <li><a href="research/">Vortex-induced vibrations</a></li>
-          <li><a href="research/">Flow sensing</a></li>
-        </ul>
-      </section>
+      <div class="work-overview">
+        <section class="home-research" aria-labelledby="interests-title">
+          <h2 id="interests-title">Research interests</h2>
+          <ul class="interest-links">
+            <li><a href="research/">Fluid–structure interactions</a></li>
+            <li><a href="research/">Vortex-induced vibrations</a></li>
+            <li><a href="research/">Flow sensing</a></li>
+          </ul>
+        </section>
+        <section class="work-sample" aria-labelledby="selected-work">
+          <div class="work-heading">
+            <h2 id="selected-work">Selected work</h2>
+            <a href="publications/">All publications <span aria-hidden="true">→</span></a>
+          </div>
+          <a class="work-link" href="research/viv/#viv-paper">
+            <strong>When do piezoelectric patches reduce vibration?</strong>
+            <span><em>Journal of Fluids and Structures</em> · 2026</span>
+          </a>
+          <a class="work-link" href="research/flow-sensing/#sensing-example-title">
+            <strong>Can pressure at four points reveal the gap between cylinders?</strong>
+            <span><em>Ocean Engineering</em> · 2026</span>
+          </a>
+        </section>
+      </div>
 
       <div class="background-grid">
         <section id="education" aria-labelledby="education-title">
