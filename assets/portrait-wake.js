@@ -44,24 +44,26 @@
     // downstream. The tracers move in simulation coordinates before projection.
     function screenX(x) {
       const d = Math.max(x - .26, 0);
-      return x - .811 * d + .321 * (1 - Math.exp(-d * .811 / .321));
+      return x - .72 * d + .285 * (1 - Math.exp(-d * .72 / .285));
     }
     function scaleY(x) {
       const d = Math.max(x - .15, 0);
-      return .205 + .795 / (1 + 2.8 * d * d);
+      return .31 + .69 / (1 + 2.8 * d * d);
     }
 
     const wash = document.createElement('canvas');
     const paint = wash.getContext('2d');
     let pixels, indices, fx, fy, diameter, right, cutoff, fade;
     const left = -1.3;
+    const downstream = screenX(10.5);
     function resize(d, x1, mobile) {
       diameter = d;
-      right = x1;
-      fade = ctx.createLinearGradient(left, 0, 2.54, 0);
-      fade.addColorStop(mobile ? .03 : .16, 'transparent');
-      fade.addColorStop(mobile ? .16 : .225, '#000');
-      fade.addColorStop(.82, '#000');
+      right = Math.min(x1, downstream);
+      fade = ctx.createLinearGradient(left, 0, downstream, 0);
+      const span = downstream - left;
+      fade.addColorStop((mobile ? .12 : .61) / span, 'transparent');
+      fade.addColorStop((mobile ? .61 : .86) / span, '#000');
+      fade.addColorStop((screenX(8) - left) / span, '#000');
       fade.addColorStop(1, 'transparent');
       // Cache the inverse projection for the soft vorticity layer.
       wash.width = Math.ceil((right - left) * d);
@@ -91,6 +93,7 @@
           fy[p] = y % 1;
         }
       }
+      return (right - left) * d;
     }
 
     function drawField(colors) {
@@ -143,7 +146,7 @@
 
     function render(dark) {
       ctx.clearRect(left, -1, right - left, 2);
-      const colors = dark ? [[64, 220, 199], [88, 166, 254]] : [[0, 151, 157], [21, 93, 174]];
+      const colors = dark ? [[64, 220, 199], [255, 126, 116]] : [[0, 151, 157], [205, 58, 63]];
       drawField(colors);
       ctx.lineCap = 'round';
       const inks = colors.map(rgb => 'rgb(' + rgb.join(',') + ')');
@@ -163,7 +166,7 @@
           const px = screenX(x[p]), py = scaleY(x[p]) * y[p];
           const distance = Math.abs(px - lastX) + Math.abs(py - lastY);
           if (distance < detail) continue;
-          if (distance < .067) ctx.lineTo(px, py);
+          if (distance < .083) ctx.lineTo(px, py);
           else ctx.moveTo(px, py);
           lastX = px;
           lastY = py;
@@ -213,15 +216,14 @@
     function resize() {
       const box = portrait.getBoundingClientRect();
       const d = box.width;
-      const end = Math.min(2.54, (document.documentElement.clientWidth - box.left) / d - .5);
-      const width = (1.3 + end) * d;
+      const end = (document.documentElement.clientWidth - box.left) / d - .5;
+      const width = wake.resize(d, end, matchMedia('(max-width: 760px)').matches);
       const ratio = Math.min(2, Math.max(1.5, window.devicePixelRatio));
       canvas.style.width = width + 'px';
       canvas.width = Math.round(width * ratio);
       canvas.height = Math.round(2 * d * ratio);
       ctx.setTransform(canvas.width * d / width, 0, 0, canvas.height / 2,
         canvas.width * 1.3 * d / width, canvas.height / 2);
-      wake.resize(d, end, matchMedia('(max-width: 760px)').matches);
       render();
     }
     function tick(now) {
