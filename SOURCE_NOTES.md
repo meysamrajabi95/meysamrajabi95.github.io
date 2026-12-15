@@ -38,7 +38,7 @@ The Research page now includes the original `wake-ridges.png`, `wake-recovery.pn
 
 Wake-study descriptions follow the three manuscript abstracts and retain their status labels. The sensing description is supported by the published article https://doi.org/10.1016/j.oceaneng.2026.127988, including the Re = 200 configuration, inverse-model comparison, sparse sensor test, and limits of extrapolation. No effectiveness claim was added for piezoelectric control beyond the established scope of that paper.
 
-The News page includes all four original source photographs: `news-teaching.jpg`, `news-aps.jpg`, `news-aps-group.jpg`, and `news-open-house.jpg`. Each image accompanies its matching event, retains its original proportions, and links to the full-size file.
+The News page uses three photographs from the Google site (`news-teaching.jpg`, `news-aps.jpg`, and `news-aps-group.jpg`). Meysam supplied the SOEST Open House group photo (`news-open-house.png`) directly. Each image retains its original proportions and links to the full-size file.
 
 ## College Physics Laboratory feedback
 

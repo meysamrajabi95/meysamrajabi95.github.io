@@ -188,7 +188,6 @@ figcaption { font-size: .875rem; line-height: 1.6; color: var(--muted); margin-t
 .news-entry-layout { grid-template-columns: minmax(0,1.15fr) minmax(0,1fr); gap: 2.8rem; }
 .news-entry-layout img { width: 100%; border-radius: 10px; }
 .news-photo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-#news-open-house .news-entry-layout > figure { max-width: 420px; }
 
 /* Teaching and student feedback */
 .two-column { grid-template-columns: minmax(0,1.7fr) minmax(0,1fr); }
