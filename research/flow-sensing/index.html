@@ -11,13 +11,13 @@
   <meta property="og:title" content="Flow sensing | Meysam Rajabi">
   <meta property="og:description" content="Meysam Rajabi studies what pressure sensors on a structure can reveal about the surrounding flow and nearby bodies.">
   <meta property="og:url" content="https://meysamrajabi95.github.io/research/flow-sensing/">
-  <meta property="og:image" content="https://meysamrajabi95.github.io/assets/images/sensing/pressure.webp">
+  <meta property="og:image" content="https://meysamrajabi95.github.io/assets/images/sensing/foil.webp">
   <link rel="icon" href="../../assets/favicon.svg?v=wake-1" type="image/svg+xml">
   <script src="../../assets/theme.js"></script>
   <link rel="stylesheet" href="../../assets/style.css?v=fsi-1">
   <link rel="stylesheet" href="../wake-dynamics/studies.css?v=1">
   <style>
-    /* Leave all four pressure traces visible at narrow widths. */
+    /* Keep playback controls away from the pressure traces and foil. */
     .fsi-toggle { left: .5rem; bottom: .5rem; right: auto; }
     @media (max-width: 360px) {
       .header-inner { padding-inline: .75rem; }
@@ -52,9 +52,9 @@
     <figure class="fsi-figure">
       <div class="fsi-motion">
         <video id="fsi-loop" width="864" height="480" muted loop playsinline controls preload="none"
-               poster="../../assets/images/sensing/pressure.webp" src="../../assets/images/sensing/pressure.mp4"
-               aria-label="Water flows past two stationary cylinders. Four colored markers on the upper cylinder connect to pressure signals that change over time.">
-          <a href="../../assets/images/sensing/pressure.gif">View the animated GIF</a>
+               poster="../../assets/images/sensing/foil.webp" src="../../assets/images/sensing/foil.mp4"
+               aria-label="A foil rises, falls and tilts as rounded ridges pass beneath it. Four pressure sensors move with the foil. Their colors match the changing pressure traces on the right.">
+          <a href="../../assets/images/sensing/foil.gif">View the animated GIF</a>
         </video>
         <button class="fsi-toggle" type="button" aria-controls="fsi-loop" aria-label="Play animation" hidden>
           <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
@@ -64,8 +64,8 @@
         </button>
       </div>
       <figcaption>
-        <span>In this illustration, each colored line shows how pressure varies at the matching point on the upper cylinder.</span>
-        <a href="../../assets/images/sensing/pressure.gif" target="_blank" rel="noopener">Open GIF ↗</a>
+        <span>In this illustration, each line tracks pressure at the matching sensor on the moving foil.</span>
+        <a href="../../assets/images/sensing/foil.gif" target="_blank" rel="noopener">Open GIF ↗</a>
       </figcaption>
     </figure>
     <p id="research-methods-title">I use flow simulations to find the most informative sensor locations and test how reliably we can estimate distance when the readings are noisy.</p>

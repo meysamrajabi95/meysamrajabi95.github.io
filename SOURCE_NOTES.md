@@ -65,7 +65,9 @@ The opening animation uses one cycle from the same two-dimensional spring-mounte
 
 ## Flow sensing
 
-The introductory animation uses the same two-dimensional cylinder model as the overview illustration at Re = 130. The four colors connect near-surface probes to their respective pressure fluctuations. The dots follow the same instant in all four signals, which share a common scale after subtracting the mean of each signal. This illustration uses different probe locations from the published four-sensor layout.
+The Flow sensing introduction shows a NACA 0012 foil heaving, pitching and moving slightly along the flow as rounded ridges pass underneath. Four colored sensors follow the underside of the foil. An illustrative two-dimensional potential-flow panel model supplies the velocities for the tracers and the pressure histories at the sensors. Each trace shows one cycle of pressure fluctuations about its own mean, with the newest value at the right. The traces share a common scale.
+
+This 6.72-second loop illustrates the sensing principle independently of the published cylinder study and the ongoing fixed-foil project. The prescribed motion and idealized flow are specific to the animation. The earlier two-cylinder loop remains available at its original URLs.
 
 The published [cylinder gap study](https://doi.org/10.1016/j.oceaneng.2026.127988) used three-dimensional simulations of stationary, equal-diameter cylinders at Re = 200. The authors’ Figure 5 shows the full pressure field around the sensing cylinder at four gap ratios. The four-point estimate comes from a separate sparse-sensor analysis in the same paper. The original Google Site image remains available at `assets/images/research-sensing.jpg`.
 
