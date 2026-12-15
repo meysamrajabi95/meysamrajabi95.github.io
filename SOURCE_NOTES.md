@@ -46,11 +46,22 @@ The introduction at `research/wake-dynamics/` uses a 4.8-second schematic of a f
 
 The page plays `fsi-current.mp4` without sound and links to `fsi-current.gif` for the same loop in GIF format. Visitors who prefer reduced motion see `fsi-current.webp` until they press Play.
 
+## Fluid–structure interactions studies
+
+The four studies by Meysam Rajabi and Ersegun D. Gedikli link to their entries on the Publications page. The captions use the figure numbers in the source manuscripts. The images in `assets/images/fsi/` are high-resolution renders of the original figure PDFs. Where only part of a figure is shown, the selected panels retain their original axes, legends and labels.
+
+- *Phase and recovery effects on cylinder wake response to traveling ridges* — Figures 5 and 6 in the revised manuscript show the pressure response at closest approach and the vorticity difference between two ridge heights.
+- *Wake-state-dependent cylinder loading during successive body passages* — Figure 13 shows a representative three-dimensional comparison at a clearance of 0.4 cylinder diameters and a gap of one diameter between bodies. The pressure residual ranges come from the four-phase comparison.
+- *Wake synchronization and cylinder forces near moving ridges* — Figures 5(a–d) and 3(a,b) show the two synchronized wakes and their force histories. The percentages refer to the nine-case two-dimensional sweep in the main computational domain.
+- *Free vibration and energy exchange near a moving ridge train* — Figures 1(a,b) and 2(c,d) show the two motion constraints, cross-flow displacement and trajectories. The mean power changes come from the energy balance over nondimensional times 1200–1600 for the smooth wall and the 4.5-diameter ridge spacing.
+
+The older Google Site images `wake-ridges.png`, `wake-recovery.png` and `wake-successive.png` remain available at their original addresses. The new viewer opens directly from each figure and provides a link to the full-resolution render.
+
 ## Research and News enrichment
 
-The Research page now includes the original `wake-ridges.png`, `wake-recovery.png`, `wake-successive.png`, `research-sensing.jpg`, and `viv-cylinder.gif` from the public Google site. Scientific figures remain uncropped and link to their original full-size files. The VIV animation is illustrative and is not presented as a result of the flexible-cylinder paper; visitors can hide it, and it starts hidden when reduced motion is requested.
+The other research pages include the original `research-sensing.jpg` and `viv-cylinder.gif` from the public Google site. The VIV animation illustrates the topic independently of the flexible-cylinder paper. Visitors can hide it, and it starts hidden when reduced motion is requested.
 
-Wake-study descriptions follow the three manuscript abstracts and retain their status labels. The sensing description is supported by the published article https://doi.org/10.1016/j.oceaneng.2026.127988, including the Re = 200 configuration, inverse-model comparison, sparse sensor test, and limits of extrapolation. No effectiveness claim was added for piezoelectric control beyond the established scope of that paper.
+The sensing description is supported by the published article https://doi.org/10.1016/j.oceaneng.2026.127988, including the Re = 200 configuration, inverse-model comparison, sparse sensor test, and limits of extrapolation. No effectiveness claim was added for piezoelectric control beyond the established scope of that paper.
 
 The News page uses three photographs from the Google site (`news-teaching.jpg`, `news-aps.jpg`, and `news-aps-group.jpg`). Meysam supplied the SOEST Open House group photo (`news-open-house.png`) directly. Each image retains its original proportions and links to the full-size file.
 

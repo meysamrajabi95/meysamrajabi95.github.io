@@ -1,0 +1,116 @@
+.study-index {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-block: 1px solid var(--line);
+  margin-top: 2.5rem;
+  padding-block: .8rem;
+}
+.study-index a, .study-case {
+  display: flex;
+  align-items: baseline;
+  gap: .7rem;
+  font-weight: 550;
+  line-height: 1.45;
+}
+.study-index a {
+  justify-content: center;
+  padding: .45rem 0;
+  font-size: .94rem;
+}
+.study-index a + a { border-left: 1px solid var(--line); }
+.study-index span, .study-case span {
+  color: var(--muted);
+  font-size: .8rem;
+  font-variant-numeric: tabular-nums;
+}
+.fsi-studies article {
+  display: grid;
+  grid-template-columns: minmax(0, .83fr) minmax(0, 1fr);
+  gap: clamp(2rem, 4.5vw, 4rem);
+  padding-block: clamp(2.5rem, 4vw, 3.5rem);
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+}
+.study-case { color: var(--muted); font-size: .88rem; align-items: center; }
+.study-case span { display: flex; align-items: center; gap: .7rem; color: var(--accent); }
+.study-case span::after { content: ""; width: 2rem; height: 1px; background: currentColor; }
+.study-story h2 { margin: .65rem 0 1.1rem; text-wrap: balance; }
+.study-story strong { color: var(--heading); font-weight: 600; }
+.study-paper {
+  margin-top: 1.4rem;
+  padding-left: .95rem;
+  border-left: 2px solid var(--active);
+  line-height: 1.55;
+  font-size: .94rem;
+  font-weight: 550;
+}
+.study-paper span { display: block; font-size: .82rem; font-weight: 450; color: var(--muted); margin-top: .15rem; }
+.study-figures {
+  border-radius: 12px;
+  border: 1px solid #dce6ea;
+  background: white;
+  padding-inline: clamp(.9rem, 1.6vw, 1.3rem);
+}
+.study-figures figure { position: relative; padding-block: 1.2rem 1rem; }
+.study-figures figure + figure { border-top: 1px solid #dce6ea; }
+.study-figures figcaption { display: flex; align-items: start; gap: .65rem; color: #465c69; }
+.study-figures figcaption strong { color: #163d51; font-weight: 650; margin-right: .25em; white-space: nowrap; }
+.enlarge {
+  display: grid;
+  flex: 0 0 36px;
+  height: 36px;
+  place-items: center;
+  border-radius: 50%;
+  background: #eff7f8;
+  color: #006570;
+}
+.enlarge::after { position: absolute; inset: 0; content: ""; cursor: zoom-in; }
+.enlarge:is(:hover, :focus-visible) { color: white; background: #006570; }
+.study-methods { padding-top: 2.5rem; max-width: 80ch; }
+.study-methods a { display: inline-block; margin-top: 1rem; font-weight: 550; }
+
+.figure-viewer {
+  background: white;
+  color: #304757;
+  border: none;
+  border-radius: 12px;
+  width: min(96vw, 1480px);
+  max-width: 96vw;
+  max-height: 94dvh;
+  padding: 1rem 1.3rem;
+  overscroll-behavior: contain;
+}
+.figure-viewer::backdrop { background: rgb(4 21 32 / 80%); }
+html:has(.figure-viewer[open]) { overflow: hidden; }
+#figure-detail { margin: 1rem auto; max-height: 67dvh; overflow: auto; }
+#figure-detail img { margin: auto; max-height: 67dvh; cursor: zoom-in; }
+#figure-detail.zoomed img { width: 250%; max-width: max-content; max-height: none; cursor: zoom-out; }
+.viewer-controls { display: flex; align-items: center; gap: .6rem; font-size: .9rem; }
+.viewer-controls a { color: #006570; font-weight: 550; margin-right: auto; }
+.viewer-controls button { border-radius: 6px; border: 1px solid #cadae0; background: #eff7f8; padding: .25rem .65rem; }
+.viewer-controls button span { font-size: 1.25em; margin-left: .25rem; }
+#figure-caption { font-size: .95rem; line-height: 1.55; max-width: 90ch; margin: 0 auto; }
+
+@media (max-width: 900px) {
+  .fsi-studies article { grid-template-columns: minmax(0, 1fr); gap: 1.6rem; }
+  .study-index a { font-size: .88rem; gap: .45rem; }
+}
+@media (max-width: 760px) {
+  .study-index { grid-template-columns: repeat(2, 1fr); margin-top: 1.8rem; }
+  .study-index a { justify-content: start; padding: .65rem .2rem; }
+  .study-index a + a { border: none; }
+  .fsi-studies article { padding-block: 2rem; }
+  .study-figures { padding-inline: .75rem; }
+  .study-figures figure { padding-block: .95rem .75rem; }
+  .study-figures figcaption { font-size: .83rem; }
+  .figure-viewer { padding: .8rem; }
+}
+@media (max-width: 390px) {
+  .study-index a { font-size: .81rem; gap: .3rem; }
+  .study-index span { display: none; }
+  .viewer-controls { gap: .4rem; font-size: .83rem; }
+}
+@media print {
+  .study-index, .enlarge, .figure-viewer { display: none; }
+  .fsi-studies article { break-inside: avoid; }
+}
