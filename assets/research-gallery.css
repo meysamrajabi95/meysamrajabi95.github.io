@@ -27,8 +27,7 @@
   line-height: 1.35;
   letter-spacing: -.02em;
   margin-block: 1.25rem .6rem;
-  font-size: clamp(1.075rem, 1.65vw, 1.2rem);
-  text-wrap: balance;
+  font-size: 1.0625rem;
 }
 .area p { color: var(--muted); line-height: 1.6; }
 .area:is(:hover, :focus-visible) { text-decoration: none; border-color: var(--active); box-shadow: 0 7px 22px rgb(15 61 78 / 8%); }
@@ -42,5 +41,4 @@
   .areas { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
   .area { display: block; grid-row: auto; }
   .area :is(h2, p) { padding-inline: 1.25rem; }
-  .area h2 { font-size: 1.175rem; }
 }
