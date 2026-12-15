@@ -1,41 +1,46 @@
-/* Shared research cards on Home and Research. */
-.areas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.6rem; }
+/* Research overview */
+.areas {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: clamp(1rem, 2vw, 1.6rem);
+}
 .area {
-  display: block;
+  display: grid;
+  grid-row: span 3;
+  grid-template-rows: subgrid;
+  align-content: start;
   background: var(--panel);
   border: 1px solid var(--line);
   border-radius: 12px;
   overflow: hidden;
-  padding-bottom: 1.5rem;
+  padding-bottom: 1.55rem;
 }
 .area-image {
-  display: grid;
-  place-items: center;
-  height: clamp(142px, 13.5vw, 176px);
-  padding: 1.2rem 1.35rem .5rem;
-  background: white;
+  width: 100%;
+  height: auto;
+  border-bottom: 1px solid var(--line);
 }
-.area-image img { width: 100%; height: 100%; min-height: 0; object-fit: contain; }
-.area :is(h2, h3, p) { padding-inline: 1.4rem; }
-.area :is(h2, h3) { font-family: inherit; font-weight: 650; line-height: 1.45; letter-spacing: -.018em; margin-block: .9rem .4rem; font-size: 1.2rem; }
+.area :is(h2, p) { padding-inline: clamp(1rem, 1.8vw, 1.4rem); }
+.area h2 {
+  font-family: inherit;
+  font-weight: 650;
+  line-height: 1.35;
+  letter-spacing: -.02em;
+  margin-block: 1.25rem .6rem;
+  font-size: clamp(1.075rem, 1.65vw, 1.2rem);
+  text-wrap: balance;
+}
 .area p { color: var(--muted); line-height: 1.6; }
 .area:is(:hover, :focus-visible) { text-decoration: none; border-color: var(--active); box-shadow: 0 7px 22px rgb(15 61 78 / 8%); }
-.area:is(:hover, :focus-visible) :is(h2, h3) { color: var(--accent); }
+.area:is(:hover, :focus-visible) h2 { color: var(--accent); }
 @media (prefers-reduced-motion: no-preference) {
   .area { transition: border-color .2s, box-shadow .2s, transform .2s; }
   .area:hover { transform: translateY(-3px); }
 }
 
-@media (max-width: 1000px) {
-  .areas { gap: 1rem; }
-  .area :is(h2, h3, p) { padding-inline: 1rem; }
-}
-@media (max-width: 850px) {
-  .area :is(h2, h3) { font-size: 1.075rem; }
-}
 @media (max-width: 760px) {
-  .areas { grid-template-columns: minmax(0, 1fr); }
-  .area-image { height: 166px; }
-  .area :is(h2, h3, p) { padding-inline: 1.25rem; }
-  .area :is(h2, h3) { font-size: 1.175rem; }
+  .areas { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .area { display: block; grid-row: auto; }
+  .area :is(h2, p) { padding-inline: 1.25rem; }
+  .area h2 { font-size: 1.175rem; }
 }

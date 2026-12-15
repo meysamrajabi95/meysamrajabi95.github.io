@@ -7,7 +7,7 @@ The homepage preserves the information and biography from [the Google homepage](
 ## Edit the site
 
 - `index.html`: biography, portrait and profile links, education, interests, tools and methods, academic service, and office/contact information.
-- `research/index.html`: wake dynamics, vortex-induced vibration, and flow sensing, with study summaries and original research figures.
+- `research/index.html` presents illustrated cards for fluid–structure interactions, vortex-induced vibrations, and flow sensing. The detailed pages contain the original research figures.
 - `publications/index.html`: all 12 publications/manuscripts, DOI/PDF links, three source abstracts, and available BibTeX citations.
 - `teaching/index.html`: teaching experience, academic service, and the original College Physics Laboratory feedback form and live comments.
 - `news/index.html`: teaching, conference, and outreach updates with original photographs.
@@ -15,7 +15,7 @@ The homepage preserves the information and biography from [the Google homepage](
 - `assets/site.js`: mobile navigation, theme switching, expandable publication panels, and copying BibTeX.
 - `assets/theme.js`: restores the selected theme before the page renders.
 - `assets/research.js`: respects reduced-motion preferences for the research animation.
-- `assets/images/`: original images from the Google site.
+- `assets/images/` contains the original images and the custom Research overview illustrations described in `SOURCE_NOTES.md`.
 - `assets/fonts/`: self-hosted Inter fonts and their SIL Open Font License.
 - `SOURCE_NOTES.md`: source pages and content decisions.
 

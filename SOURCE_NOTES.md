@@ -13,7 +13,7 @@ Source reviewed: October 26, 2026. These notes support future editing; they are 
 ## Decisions preserved in this version
 
 - The restyled homepage preserves the Google homepage's biography, profile/contact details, education, interests, full methods descriptions, and academic service. The live Google homepage was checked again on October 26, 2026, and matched the initial source snapshot.
-- Research, publications, teaching, and news now have separate static pages. Wake dynamics leads the research page, followed by vortex-induced vibration and flow sensing.
+- The Research overview covers fluid–structure interactions, vortex-induced vibrations, and flow sensing. The first topic retains the original `research/wake-dynamics/` address and includes the wake studies.
 - Meysam Rajabi confirmed his current status as a PhD candidate on December 12, 2026. The 2022 start date refers to the doctoral program.
 - The three wake manuscripts retain the source labels “Under submission” or “Under review.” Their full abstracts remain available in expandable sections.
 - The source publication list gives “Ersegun Deniz” for the final author of the 2023 INTNAM entry. This was preserved rather than silently changing the bibliographic record; check the proceedings before correcting it.
@@ -30,7 +30,15 @@ Source reviewed: October 26, 2026. These notes support future editing; they are 
 - `assets/images/wake-overview.png`: original cylinder/wall/ridge flow visualization from the wake dynamics page.
 - `assets/images/news-aps-group.jpg`: original FSINLD group photograph from the News page.
 
-Other downloaded source images are retained locally in `.scratch/source-images/` for future edits. Only the images referenced by the site are published.
+Other downloaded source images are retained locally in `.scratch/source-images/` for future edits. The previous Research thumbnails remain available at their existing URLs.
+
+## Research card illustrations
+
+The three 1440 × 800 WebP illustrations were made for the Research overview. They are conceptual illustrations and do not report results from the linked papers. The detailed pages retain the original research figures.
+
+- `area-fsi.webp` shows a flexible cantilever bending in a current. Its deflection and the surrounding flow lines are schematic.
+- `area-viv.webp` shows a snapshot from a two-dimensional lattice Boltzmann simulation of a freely vibrating cylinder at Re = 140. The spring, arrow and reference positions illustrate transverse motion. Teal and red indicate opposite signs of vorticity.
+- `area-sensing.webp` illustrates four pressure measurements near the surface of the upper cylinder in a side-by-side pair. The flow field and pressure traces come from a separate two-dimensional simulation at Re = 130. Each trace is centered and scaled independently to make the waveform visible. Their displayed heights cannot be used to compare pressure amplitudes.
 
 ## Research and News enrichment
 
