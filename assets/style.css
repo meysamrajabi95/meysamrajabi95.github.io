@@ -152,6 +152,51 @@ pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.8 ui-monosp
 .back-link a { text-decoration: underline; }
 .research-area + .research-area { margin-top: 2.5rem; border-top: 1px solid var(--line); padding-top: 2.5rem; }
 .research-area > p { max-width: 80ch; }
+.fsi-intro {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .9rem clamp(2rem, 4.75vw, 4.5rem);
+}
+.fsi-intro > div { align-self: end; }
+.fsi-question {
+  color: var(--heading);
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-wrap: balance;
+}
+.fsi-figure { grid-area: 1 / 2 / 3; align-self: center; min-width: 0; }
+.fsi-motion {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #eff8fa;
+}
+.fsi-motion video, .fsi-motion img { display: block; width: 100%; height: auto; }
+.fsi-toggle {
+  position: absolute;
+  right: .75rem;
+  bottom: .75rem;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  color: #123e54;
+  background: #ffffffed;
+  border: 1px solid #bad1da;
+  border-radius: 50%;
+}
+.fsi-toggle:hover { color: #006e77; border-color: currentColor; }
+.fsi-toggle:not(.playing) .pause, .fsi-toggle.playing .play { display: none; }
+.fsi-figure figcaption { display: flex; align-items: baseline; gap: 1rem; margin-top: .65rem; }
+.fsi-figure figcaption a { white-space: nowrap; font-weight: 550; }
+@media (max-width: 760px) {
+  .fsi-intro { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+  .fsi-question { font-size: 1.1rem; }
+  .fsi-figure { grid-area: auto; }
+  .fsi-figure figcaption { flex-wrap: wrap; gap: .35rem; }
+}
 .research-study, .research-topic-layout, .news-entry-layout, .two-column {
   display: grid;
   grid-template-columns: minmax(0,1.2fr) minmax(0,1fr);

@@ -11,11 +11,12 @@
   <meta property="og:title" content="Fluid–structure interactions | Meysam Rajabi">
   <meta property="og:description" content="Meysam Rajabi studies how fluid forces and structural motion interact, including how nearby bodies and moving boundaries change wakes, lift, and drag.">
   <meta property="og:url" content="https://meysamrajabi95.github.io/research/wake-dynamics/">
-  <meta property="og:image" content="https://meysamrajabi95.github.io/assets/images/wake-overview.png">
+  <meta property="og:image" content="https://meysamrajabi95.github.io/assets/images/fsi-current.webp">
   <link rel="icon" href="../../assets/favicon.svg?v=wake-1" type="image/svg+xml">
   <script src="../../assets/theme.js"></script>
-  <link rel="stylesheet" href="../../assets/style.css?v=wake-1">
+  <link rel="stylesheet" href="../../assets/style.css?v=fsi-1">
   <script src="../../assets/site.js" defer></script>
+  <script src="../../assets/research.js?v=fsi-1" defer></script>
 </head>
 <body data-page="research">
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -33,7 +34,32 @@
   <nav class="back-link" aria-label="Research navigation"><a href="../">All research</a></nav>
 <section class="research-area" id="wake-dynamics" aria-labelledby="wake-title">
   <h1 class="page-title" id="wake-title">Fluid–structure interactions</h1>
-  <p>How does a structure respond to the forces exerted by flowing water, and how does its motion change those forces? I use fixed cylinders to isolate the effects of nearby bodies and moving boundaries on lift and drag. When a cylinder is <a href="../viv/">free to vibrate</a>, I also examine how its motion changes the timing of vortex shedding.</p>
+  <div class="fsi-intro">
+    <div>
+      <p class="fsi-question">How does a structure’s motion change the flow that drives it?</p>
+      <p>Consider a flexible cylinder anchored at its base. As the current strengthens, the cylinder bends downstream. Its new shape redirects the flow, changing the pressure on the cylinder and the force that bends it.</p>
+    </div>
+    <figure class="fsi-figure">
+      <div class="fsi-motion">
+        <video id="fsi-loop" width="720" height="400" muted loop playsinline controls preload="none"
+               poster="../../assets/images/fsi-current.webp" src="../../assets/images/fsi-current.mp4"
+               aria-label="A flexible cylinder bends downstream as the current strengthens and springs back as it weakens.">
+          <a href="../../assets/images/fsi-current.gif">View the animated GIF</a>
+        </video>
+        <button class="fsi-toggle" type="button" aria-controls="fsi-loop" aria-label="Play animation" hidden>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+            <path class="pause" d="M4 3h2.7v10H4zM9.3 3H12v10H9.3z"/>
+            <path class="play" d="M4 2.2 13.5 8 4 13.8z"/>
+          </svg>
+        </button>
+      </div>
+      <figcaption>
+        <span>In this schematic, the dashed outline marks the unloaded cylinder. The red arrow tracks the tip.</span>
+        <a href="../../assets/images/fsi-current.gif" target="_blank" rel="noopener">Open GIF ↗</a>
+      </figcaption>
+    </figure>
+    <p>I use fixed cylinders to isolate the effects of nearby bodies and moving boundaries on lift and drag. When a cylinder is <a href="../viv/">free to vibrate</a>, I also examine how its motion changes the timing of vortex shedding.</p>
+  </div>
 </section>
 
 <section class="research-area" aria-labelledby="wake-loading">

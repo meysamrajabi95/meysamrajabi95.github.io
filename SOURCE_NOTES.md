@@ -40,6 +40,12 @@ The three 1440 × 800 WebP illustrations were made for the Research overview. Th
 - `area-viv.webp` shows a snapshot from a two-dimensional lattice Boltzmann simulation of a freely vibrating cylinder at Re = 140. The spring, arrow and reference positions illustrate transverse motion. Teal and red indicate opposite signs of vorticity.
 - `area-sensing.webp` illustrates four pressure measurements near the surface of the upper cylinder in a side-by-side pair. The flow field and pressure traces come from a separate two-dimensional simulation at Re = 130. Each trace is centered and scaled independently to make the waveform visible. Their displayed heights cannot be used to compare pressure amplitudes.
 
+## Fluid–structure interactions introduction
+
+The introduction at `research/wake-dynamics/` uses a 4.8-second schematic of a flexible cylinder clamped at its base. A simplified bending model uses the local relative flow speed to estimate drag. The cylinder keeps its length as it bends. The teal arrows change length with current speed, and the red arrow follows the tip. The surrounding flow lines are illustrative. The animation is independent of the research results below it.
+
+The page plays `fsi-current.mp4` without sound and links to `fsi-current.gif` for the same loop in GIF format. Visitors who prefer reduced motion see `fsi-current.webp` until they press Play.
+
 ## Research and News enrichment
 
 The Research page now includes the original `wake-ridges.png`, `wake-recovery.png`, `wake-successive.png`, `research-sensing.jpg`, and `viv-cylinder.gif` from the public Google site. Scientific figures remain uncropped and link to their original full-size files. The VIV animation is illustrative and is not presented as a result of the flexible-cylinder paper; visitors can hide it, and it starts hidden when reduced motion is requested.
