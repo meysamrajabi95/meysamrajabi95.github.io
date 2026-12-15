@@ -11,7 +11,7 @@
   <meta property="og:title" content="Flow sensing | Meysam Rajabi">
   <meta property="og:description" content="Meysam Rajabi studies what pressure sensors on a structure can reveal about the surrounding flow and nearby bodies.">
   <meta property="og:url" content="https://meysamrajabi95.github.io/research/flow-sensing/">
-  <meta property="og:image" content="https://meysamrajabi95.github.io/assets/images/sensing/foil.webp">
+  <meta property="og:image" content="https://meysamrajabi95.github.io/assets/images/sensing/foil.webp?v=2">
   <link rel="icon" href="../../assets/favicon.svg?v=wake-1" type="image/svg+xml">
   <script src="../../assets/theme.js"></script>
   <link rel="stylesheet" href="../../assets/style.css?v=fsi-1">
@@ -52,9 +52,9 @@
     <figure class="fsi-figure">
       <div class="fsi-motion">
         <video id="fsi-loop" width="864" height="480" muted loop playsinline controls preload="none"
-               poster="../../assets/images/sensing/foil.webp" src="../../assets/images/sensing/foil.mp4"
-               aria-label="A foil rises, falls and tilts as rounded ridges pass beneath it. Four pressure sensors move with the foil. Their colors match the changing pressure traces on the right.">
-          <a href="../../assets/images/sensing/foil.gif">View the animated GIF</a>
+               poster="../../assets/images/sensing/foil.webp?v=2" src="../../assets/images/sensing/foil.mp4?v=2"
+               aria-label="A moving foil passes above small rounded ridges. Four sensors blink on its underside, each matching the color of a pressure trace on the right.">
+          <a href="../../assets/images/sensing/foil.gif?v=2">View the animated GIF</a>
         </video>
         <button class="fsi-toggle" type="button" aria-controls="fsi-loop" aria-label="Play animation" hidden>
           <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
@@ -65,7 +65,7 @@
       </div>
       <figcaption>
         <span>In this illustration, each line tracks pressure at the matching sensor on the moving foil.</span>
-        <a href="../../assets/images/sensing/foil.gif" target="_blank" rel="noopener">Open GIF ↗</a>
+        <a href="../../assets/images/sensing/foil.gif?v=2" target="_blank" rel="noopener">Open GIF ↗</a>
       </figcaption>
     </figure>
     <p id="research-methods-title">I use flow simulations to find the most informative sensor locations and test how reliably we can estimate distance when the readings are noisy.</p>
@@ -98,8 +98,24 @@
 </section>
 
 <section class="research-area" aria-labelledby="foil-title">
-  <h2 id="foil-title">Ongoing work</h2>
-  <p>I’m studying how pressure changes along a fixed foil as a ridge on a moving wall passes beneath it. Can the pressure signal distinguish a taller ridge from a closer wall when both leave the same minimum gap?</p>
+  <div class="research-study">
+    <div class="study-story">
+      <h2 id="foil-title">Ongoing work</h2>
+      <p>I’m studying how pressure changes along a fixed foil as a ridge on a moving wall passes beneath it.</p>
+      <p>Can the pressure signal distinguish a taller ridge from a closer wall when both leave the same minimum gap?</p>
+    </div>
+    <div class="study-figures">
+      <figure>
+        <img src="../../assets/images/sensing/fixed-foil.png" width="2300" height="714" alt="A single ridge on a wall moving to the right passes beneath a stationary NACA 0012 foil. A vertical line marks the minimum gap." loading="lazy" decoding="async">
+        <figcaption>
+          <span>At closest approach, the gap between the ridge and the fixed foil is 5% of the foil’s chord length.</span>
+          <a class="enlarge" href="../../assets/images/sensing/fixed-foil.png" target="_blank" rel="noopener" aria-label="Enlarge the fixed foil and moving ridge diagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg>
+          </a>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
 </section>
 
 <dialog class="figure-viewer" aria-labelledby="figure-caption">

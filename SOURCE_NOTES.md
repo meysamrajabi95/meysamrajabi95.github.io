@@ -38,7 +38,7 @@ The three 1440 × 800 WebP illustrations were made for the Research overview. Th
 
 - `area-fsi.webp` shows a flexible cantilever bending in a current. Its deflection and the surrounding flow lines are schematic.
 - `area-viv.webp` shows a snapshot from a two-dimensional lattice Boltzmann simulation of a freely vibrating cylinder at Re = 140. The spring, arrow and reference positions illustrate transverse motion. Teal and red indicate opposite signs of vorticity.
-- `area-sensing.webp` illustrates four pressure measurements near the surface of the upper cylinder in a side-by-side pair. The flow field and pressure traces come from a separate two-dimensional simulation at Re = 130. Each trace is centered and scaled independently to make the waveform visible. Their displayed heights cannot be used to compare pressure amplitudes.
+- `area-sensing.webp` shows a frame from the moving-foil illustration with four illuminated pressure sensors above a ridged wall.
 
 ## Fluid–structure interactions introduction
 
@@ -65,13 +65,13 @@ The opening animation uses one cycle from the same two-dimensional spring-mounte
 
 ## Flow sensing
 
-The Flow sensing introduction shows a NACA 0012 foil heaving, pitching and moving slightly along the flow as rounded ridges pass underneath. Four colored sensors follow the underside of the foil. An illustrative two-dimensional potential-flow panel model supplies the velocities for the tracers and the pressure histories at the sensors. Each trace shows one cycle of pressure fluctuations about its own mean, with the newest value at the right. The traces share a common scale.
+The Flow sensing introduction shows a NACA 0012 foil heaving, pitching and moving slightly along the flow as small rounded ridges pass underneath. Four colored sensors blink together on the underside of the foil. The light pulses help locate the sensors and are independent of pressure. An illustrative two-dimensional potential-flow panel model supplies the velocities for the tracers and the pressure histories at the sensors. Each trace shows one cycle of pressure fluctuations about its own mean, with the newest value at the right. The traces share a common scale.
 
 This 6.72-second loop illustrates the sensing principle independently of the published cylinder study and the ongoing fixed-foil project. The prescribed motion and idealized flow are specific to the animation. The earlier two-cylinder loop remains available at its original URLs.
 
 The published [cylinder gap study](https://doi.org/10.1016/j.oceaneng.2026.127988) used three-dimensional simulations of stationary, equal-diameter cylinders at Re = 200. The authors’ Figure 5 shows the full pressure field around the sensing cylinder at four gap ratios. The four-point estimate comes from a separate sparse-sensor analysis in the same paper. The original Google Site image remains available at `assets/images/research-sensing.jpg`.
 
-The ongoing foil study asks whether the pressure response distinguishes ridge height from foil–wall separation at equal minimum clearance. The page presents this as an open question.
+The ongoing foil study asks whether the pressure response distinguishes ridge height from foil–wall separation at equal minimum clearance. The page presents this as an open question. The fixed-foil diagram is the closest-passage view from panel (a) of the study’s original MATLAB geometry figure, `R20A15_setup.pdf`. Its 5% chord clearance applies to the illustrated case.
 
 ## Research and News enrichment
 
