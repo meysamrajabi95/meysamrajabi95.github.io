@@ -73,8 +73,7 @@ li::marker { color: var(--accent); }
 }
 .header-inner { min-height: 76px; gap: 1.5rem; justify-content: space-between; }
 .wordmark { gap: .65rem; font-size: 1.19rem; font-weight: 700; letter-spacing: -.035em; color: var(--heading); white-space: nowrap; }
-.wordmark::before { content: ''; width: 62px; height: 36px; background: url('favicon.svg?v=wake-1') center / contain no-repeat; }
-:root[data-theme="dark"] .wordmark::before { filter: brightness(1.7); }
+.wordmark::before { content: ''; flex-shrink: 0; width: 62px; height: 36px; background: url('wake-mark.svg?v=mark-2') center / contain no-repeat; }
 .wordmark:hover { text-decoration: none; }
 .header-controls { gap: 2rem; }
 .site-nav { gap: clamp(1rem, 2.3vw, 2.1rem); }
@@ -287,6 +286,9 @@ figcaption { font-size: .875rem; line-height: 1.6; color: var(--muted); margin-t
   .wordmark::before { width: 46px; }
   .menu-toggle:not([hidden]) { margin-right: .25rem; }
   .news-photo-pair { grid-template-columns: 1fr; gap: 1.4rem; }
+}
+@media (max-width: 360px) {
+  .header-inner { padding-inline: .75rem; }
 }
 @media print {
   :root, :root[data-theme="dark"] { --background: white; --text: #111; --heading: #111; --muted: #555; --line: #ddd; --soft: white; --accent: #111; }
