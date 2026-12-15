@@ -11,11 +11,22 @@
   <meta property="og:title" content="Flow sensing | Meysam Rajabi">
   <meta property="og:description" content="Meysam Rajabi studies what pressure sensors on a structure can reveal about the surrounding flow and nearby bodies.">
   <meta property="og:url" content="https://meysamrajabi95.github.io/research/flow-sensing/">
-  <meta property="og:image" content="https://meysamrajabi95.github.io/assets/images/research-sensing.jpg">
+  <meta property="og:image" content="https://meysamrajabi95.github.io/assets/images/sensing/pressure.webp">
   <link rel="icon" href="../../assets/favicon.svg?v=wake-1" type="image/svg+xml">
   <script src="../../assets/theme.js"></script>
-  <link rel="stylesheet" href="../../assets/style.css?v=wake-1">
+  <link rel="stylesheet" href="../../assets/style.css?v=fsi-1">
+  <link rel="stylesheet" href="../wake-dynamics/studies.css?v=1">
+  <style>
+    /* Leave all four pressure traces visible at narrow widths. */
+    .fsi-toggle { left: .5rem; bottom: .5rem; right: auto; }
+    @media (max-width: 360px) {
+      .header-inner { padding-inline: .75rem; }
+      .fsi-toggle { left: .25rem; bottom: .25rem; width: 32px; height: 32px; }
+    }
+  </style>
+  <script src="../wake-dynamics/figures.js?v=1" defer></script>
   <script src="../../assets/site.js" defer></script>
+  <script src="../../assets/research.js?v=fsi-1" defer></script>
 </head>
 <body data-page="research">
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -33,25 +44,73 @@
   <nav class="back-link" aria-label="Research navigation"><a href="../">All research</a></nav>
 <section class="research-area" id="flow-sensing" aria-labelledby="sensing-title">
   <h1 class="page-title" id="sensing-title">Flow sensing</h1>
-  <p>I study what a structure can sense about its surroundings through the pressure on its surface. When a nearby body changes the flow, it also changes how pressure varies around the structure and over time. I use these pressure patterns to investigate which features of the surrounding flow or nearby geometry can be inferred from measurements on the structure itself.</p>
-  <p id="research-methods-title">A central question is how much of that information a small set of sensors can capture. Two configurations may produce similar readings at one location and different readings elsewhere on the surface. I use flow simulations to compare sensor locations and test how reliably an inverse model can distinguish configurations when measurements contain noise or the model encounters conditions outside its training range.</p>
-</section>
-
-<section class="research-area" aria-labelledby="sensing-example-title">
-  <h2 id="sensing-example-title">Estimating the gap between cylinders</h2>
-  <div class="research-topic-layout">
+  <div class="fsi-intro">
     <div>
-      <p>In one study, I asked whether pressure on one cylinder could reveal the distance to a second cylinder beside it. I varied the gap between two stationary, equal-diameter cylinders in three-dimensional simulations at Re = 200. The figure shows the flow around the pair and the sampling locations on the upper cylinder.</p>
-      <p>I compared inverse models, evaluated a four-sensor layout, and tested sensitivity to added noise. Gaussian process regression gave the strongest predictions in this benchmark. The models estimated unseen gaps within the sampled range more reliably than gaps requiring extrapolation. Extending this result to moving bodies or other geometries requires further validation.</p>
-      <div class="research-paper-links"><a href="../../publications/#Rajabi2026InverseIdentification">Gap-identification study · 2026 →</a><a href="https://doi.org/10.1016/j.oceaneng.2026.127988">Published article ↗</a></div>
+      <p class="fsi-question">Can a structure sense a nearby object without touching it?</p>
+      <p>A nearby object redirects water around a structure, changing the pressure on the structure’s surface. I study what a few pressure sensors can reveal about the object’s shape and position.</p>
     </div>
-    <figure class="research-figure sensing-figure">
-      <a class="figure-link" href="../../assets/images/research-sensing.jpg" target="_blank" rel="noopener" aria-label="Open full-size cylinder pressure-sensing figure"><img src="../../assets/images/research-sensing.jpg" width="1280" height="1152" alt="Flow around two side-by-side cylinders with pressure-sampling locations marked on the upper sensing cylinder" loading="lazy"></a>
-      <figcaption>The markers on the upper cylinder show an illustrative pressure-sampling arrangement. The study also evaluates a four-sensor layout. <a href="../../assets/images/research-sensing.jpg" target="_blank" rel="noopener">Full-size figure ↗</a></figcaption>
+    <figure class="fsi-figure">
+      <div class="fsi-motion">
+        <video id="fsi-loop" width="864" height="480" muted loop playsinline controls preload="none"
+               poster="../../assets/images/sensing/pressure.webp" src="../../assets/images/sensing/pressure.mp4"
+               aria-label="Water flows past two stationary cylinders. Four colored markers on the upper cylinder connect to pressure signals that change over time.">
+          <a href="../../assets/images/sensing/pressure.gif">View the animated GIF</a>
+        </video>
+        <button class="fsi-toggle" type="button" aria-controls="fsi-loop" aria-label="Play animation" hidden>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+            <path class="pause" d="M4 3h2.7v10H4zM9.3 3H12v10H9.3z"/>
+            <path class="play" d="M4 2.2 13.5 8 4 13.8z"/>
+          </svg>
+        </button>
+      </div>
+      <figcaption>
+        <span>In this illustration, each colored line shows how pressure varies at the matching point on the upper cylinder.</span>
+        <a href="../../assets/images/sensing/pressure.gif" target="_blank" rel="noopener">Open GIF ↗</a>
+      </figcaption>
     </figure>
+    <p id="research-methods-title">I use flow simulations to find the most informative sensor locations and test how reliably we can estimate distance when the readings are noisy.</p>
   </div>
 </section>
 
+<section class="research-area" aria-labelledby="sensing-example-title">
+  <div class="research-study">
+    <div class="study-story">
+      <h2 id="sensing-example-title">How far apart are the cylinders?</h2>
+      <p>In three-dimensional simulations of two stationary cylinders, we estimated the gap between them using pressure at <strong>just four points on one cylinder</strong>.</p>
+      <p>The estimates were most reliable for gaps within the range used to train the model.</p>
+      <p class="study-paper">
+        <a href="https://doi.org/10.1016/j.oceaneng.2026.127988" target="_blank" rel="noopener">Read the paper ↗</a>
+        <span><em>Ocean Engineering</em> (2026) · <a href="../../publications/#Rajabi2026InverseIdentification">Citation</a></span>
+      </p>
+    </div>
+    <div class="study-figures">
+      <figure>
+        <img src="../../assets/images/sensing/gap-pressure.png" width="2220" height="919" alt="Four maps show pressure fluctuations around the cylinder over time. The red and blue bands are strongest at a gap ratio of 0.1 and much fainter at 0.2." loading="lazy" decoding="async">
+        <figcaption>
+          <span><strong>Fig. 5</strong> Pressure fluctuations weakened sharply when the gap increased from 10% to 20% of the cylinder diameter.</span>
+          <a class="enlarge" href="../../assets/images/sensing/gap-pressure.png" target="_blank" rel="noopener" aria-label="Enlarge the pressure maps for four cylinder gaps">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg>
+          </a>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="research-area" aria-labelledby="foil-title">
+  <h2 id="foil-title">Ongoing work</h2>
+  <p>I’m studying how pressure changes along a fixed foil as a ridge on a moving wall passes beneath it. Can the pressure signal distinguish a taller ridge from a closer wall when both leave the same minimum gap?</p>
+</section>
+
+<dialog class="figure-viewer" aria-labelledby="figure-caption">
+  <div class="viewer-controls">
+    <a target="_blank" rel="noopener">Original ↗</a>
+    <button class="viewer-zoom" type="button" aria-controls="figure-detail">Zoom in</button>
+    <button class="viewer-close" type="button" autofocus>Close <span aria-hidden="true">×</span></button>
+  </div>
+  <div id="figure-detail" tabindex="0" role="region" aria-label="Figure detail"><img alt=""></div>
+  <p id="figure-caption"></p>
+</dialog>
   </main>
   <footer class="site-footer">
     <div class="container">

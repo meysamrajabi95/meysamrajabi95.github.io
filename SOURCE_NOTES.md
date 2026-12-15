@@ -63,11 +63,15 @@ The VIV overview features one example from [Piezoelectric Modulation of In-Line 
 
 The opening animation uses one cycle from the same two-dimensional spring-mounted cylinder model as the Research overview illustration. It uses 96 velocity fields at Re = 140. The colored field shows opposite signs of vorticity, and short trails follow the computed velocities. The playback speed, spring and reference outlines are illustrative. The flexible-cylinder results start below the introduction. The original Google Site GIF remains available at `assets/images/viv-cylinder.gif`.
 
+## Flow sensing
+
+The introductory animation uses the same two-dimensional cylinder model as the overview illustration at Re = 130. The four colors connect near-surface probes to their respective pressure fluctuations. The dots follow the same instant in all four signals, which share a common scale after subtracting the mean of each signal. This illustration uses different probe locations from the published four-sensor layout.
+
+The published [cylinder gap study](https://doi.org/10.1016/j.oceaneng.2026.127988) used three-dimensional simulations of stationary, equal-diameter cylinders at Re = 200. The authors’ Figure 5 shows the full pressure field around the sensing cylinder at four gap ratios. The four-point estimate comes from a separate sparse-sensor analysis in the same paper. The original Google Site image remains available at `assets/images/research-sensing.jpg`.
+
+The ongoing foil study asks whether the pressure response distinguishes ridge height from foil–wall separation at equal minimum clearance. The page presents this as an open question.
+
 ## Research and News enrichment
-
-The flow sensing page includes the original `research-sensing.jpg` from the public Google site. The introductory animations on the other two research pages include playback controls and start paused for visitors who prefer reduced motion.
-
-The sensing description is supported by the published article https://doi.org/10.1016/j.oceaneng.2026.127988, including the Re = 200 configuration, inverse-model comparison, sparse sensor test, and limits of extrapolation. No effectiveness claim was added for piezoelectric control beyond the established scope of that paper.
 
 The News page uses three photographs from the Google site (`news-teaching.jpg`, `news-aps.jpg`, and `news-aps-group.jpg`). Meysam supplied the SOEST Open House group photo (`news-open-house.png`) directly. Each image retains its original proportions and links to the full-size file.
 
