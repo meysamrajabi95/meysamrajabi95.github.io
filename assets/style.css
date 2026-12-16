@@ -66,6 +66,14 @@ h1 { font-size: clamp(1.75rem, 1.5rem + 1vw, 2.25rem); }
 h2 { font-size: clamp(1.3125rem, 1.125rem + .5vw, 1.5rem); margin-bottom: 1rem; }
 h3 { font-size: 1rem; font-weight: 650; letter-spacing: -.018em; line-height: 1.45; }
 p + p { margin-top: .9em; }
+/* Justify running text while preserving labels, citations and short metadata. */
+main p:not([class], .education-list p, .contact p, .feedback-intro p, .figure-viewer p) {
+  text-align: justify;
+  text-align-last: start;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  hyphenate-limit-chars: 7 3 3;
+}
 ul { margin: .7rem 0; padding-left: 1.25rem; }
 li::marker { color: var(--accent); }
 ::selection { background: #c1efeb; color: #082131; }
