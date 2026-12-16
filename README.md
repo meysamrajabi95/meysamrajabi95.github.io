@@ -9,7 +9,7 @@ The homepage preserves the information and biography from [the Google homepage](
 - `index.html`: biography, portrait and profile links, education, interests, tools and methods, academic service, and office/contact information.
 - `research/index.html` presents illustrated cards for fluid–structure interactions, vortex-induced vibrations, and flow sensing. The detailed pages contain the original research figures.
 - `publications/index.html`: all 12 publications/manuscripts, DOI/PDF links, three source abstracts, and available BibTeX citations.
-- `teaching/index.html` covers the College Physics Laboratory, class photo, student comments, and feedback form.
+- `teaching/index.html` covers the College Physics Laboratory, student feedback, and two courses in development.
 - `news/index.html`: teaching, conference, and outreach updates with original photographs.
 - `assets/style.css`: shared typography, colors, light/dark themes, and responsive layouts.
 - `assets/site.js`: mobile navigation, theme switching, expandable publication panels, and copying BibTeX.
@@ -41,4 +41,4 @@ Commit updates to `main`; GitHub Pages republishes after its deployment complete
 
 Keep published articles separate from manuscripts in progress. Update a manuscript's status only when confirmed. BibTeX entries use the metadata already supplied on the original site; missing volumes/pages are not guessed. Manuscripts use `@unpublished`, with status and intended journal in the note.
 
-The source's documented teaching semesters are preserved. Empty Projects and Fluid Mechanics pages were omitted. No CV download was added because the source did not supply a CV file.
+Keep current teaching separate from courses in development. The College Physics Laboratory section includes the class photo, comments, and feedback form.

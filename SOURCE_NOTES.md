@@ -19,8 +19,8 @@ Source reviewed: October 26, 2026. These notes support future editing; they are 
 - The source publication list gives “Ersegun Deniz” for the final author of the 2023 INTNAM entry. This was preserved rather than silently changing the bibliographic record; check the proceedings before correcting it.
 - The footer's incorrect `mailto:raajjabi@gmail.com` was replaced by the matching address `mailto:rajabimcr@gmail.com`, which is confirmed by the source homepage's contact block.
 - The LinkedIn tracking query was removed; the profile path was preserved.
-- Empty Projects and Fluid Mechanics pages were omitted. Fluid mechanics is listed as a teaching interest, not an established taught course.
-- The source lists PHYS 170L for Fall 2024 and Spring 2025 and PHYS 151L for Fall 2024. This version does not invent later semester assignments.
+- On December 16, 2026, Meysam confirmed that he has been teaching PHYS 151L and PHYS 170L since Fall 2024. The Teaching page uses this statement in place of the original semester list.
+- Fluid Mechanics and Fluid–Structure Interactions are teaching interests. The page presents both as courses in development.
 - The B.Sc. source specifies Civil Engineering, Shiraz, Iran (2017), but no university name; this version leaves it unspecified.
 - Original images remain unmodified. The portrait is displayed using a responsive crop; the scientific flow image is displayed in full.
 
