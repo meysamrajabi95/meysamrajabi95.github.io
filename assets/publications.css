@@ -48,6 +48,7 @@
 
 .bibliography {
   padding-left: 1.6rem;
+  font-size: .875rem;
 }
 
 .bibliography > li {
@@ -61,11 +62,11 @@
 
 .bibliography > li::marker {
   color: var(--muted);
-  font-size: .9375rem;
   font-variant-numeric: tabular-nums;
 }
 
 .publication h3 {
+  font-size: .9375rem;
   line-height: 1.5;
   margin-bottom: .3rem;
 }
@@ -86,7 +87,7 @@
   background: var(--soft);
   color: var(--muted);
   border-radius: 4px;
-  font-size: .8125rem;
+  font-size: .75rem;
   font-weight: 550;
 }
 
@@ -111,7 +112,7 @@
   border-radius: 6px;
   background: var(--panel);
   color: var(--text);
-  font-size: .875rem;
+  font-size: .8125rem;
   font-weight: 550;
   line-height: 1.4;
   text-decoration: none;
@@ -124,10 +125,10 @@
   background: var(--soft);
 }
 
-.bib-download { min-height: 2.5rem; white-space: nowrap; }
+.bib-download { min-height: 2.5rem; font-size: .875rem; white-space: nowrap; }
 
 .pill-research span {
-  font-size: 1.1rem;
+  font-size: 1rem;
   line-height: 1;
 }
 
@@ -179,7 +180,7 @@
   margin: 0;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
-  font: .875rem/1.65 ui-monospace, Consolas, monospace;
+  font: .8125rem/1.65 ui-monospace, Consolas, monospace;
 }
 
 .publication:target h3,

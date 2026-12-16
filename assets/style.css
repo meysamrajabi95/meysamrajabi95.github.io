@@ -213,22 +213,24 @@ figcaption { font-size: .875rem; line-height: 1.6; color: var(--muted); margin-t
 .sensing-figure img { max-height: 370px; }
 
 /* Teaching and student feedback */
-.lab-course, .planned-courses {
+.lab-course {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
   gap: var(--row-space) clamp(2rem, 4vw, 3.5rem);
+  align-items: center;
 }
-.lab-course { align-items: center; }
 .course-label { color: var(--accent); font-size: .925rem; font-weight: 600; }
 .lab-course h2 { margin: .35rem 0; }
 .lab-role { color: var(--muted); font-size: .93rem; text-wrap: balance; }
 .lab-copy strong { font-weight: 650; color: var(--heading); white-space: nowrap; }
-.planned-courses {
-  margin-top: var(--section-space);
+.planned-courses { margin-top: var(--section-space); }
+.planned-courses section {
   padding-top: var(--row-space);
   border-top: 1px solid var(--line);
 }
+.planned-courses section + section { margin-top: var(--row-space); }
 .planned-courses h2 { margin: .35rem 0 .65rem; }
+.planned-courses p { max-width: 86ch; text-wrap: pretty; }
 .lab-photo a { position: relative; display: block; cursor: zoom-in; border-radius: 10px; }
 .lab-photo img {
   width: 100%;
@@ -297,8 +299,7 @@ figcaption { font-size: .875rem; line-height: 1.6; color: var(--muted); margin-t
 .feedback-form { height: 520px; }
 .feedback-responses { height: 600px; }
 @media (max-width: 850px) {
-  .lab-course, .planned-courses { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
-  .planned-courses section + section { border-top: 1px solid var(--line); padding-top: 1.25rem; }
+  .lab-course { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
 }
 @media (max-width: 760px) {
   .feedback-panel-body { padding: .85rem .65rem; }
