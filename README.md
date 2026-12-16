@@ -9,7 +9,7 @@ The homepage preserves the information and biography from [the Google homepage](
 - `index.html`: biography, portrait and profile links, education, interests, tools and methods, academic service, and office/contact information.
 - `research/index.html` presents illustrated cards for fluid–structure interactions, vortex-induced vibrations, and flow sensing. The detailed pages contain the original research figures.
 - `publications/index.html`: all 12 publications/manuscripts, DOI/PDF links, three source abstracts, and available BibTeX citations.
-- `teaching/index.html`: teaching experience, academic service, and the original College Physics Laboratory feedback form and live comments.
+- `teaching/index.html` covers the College Physics Laboratory, class photo, student comments, and feedback form.
 - `news/index.html`: teaching, conference, and outreach updates with original photographs.
 - `assets/style.css`: shared typography, colors, light/dark themes, and responsive layouts.
 - `assets/site.js`: mobile navigation, theme switching, expandable publication panels, and copying BibTeX.
