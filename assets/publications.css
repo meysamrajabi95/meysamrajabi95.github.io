@@ -9,14 +9,16 @@
 }
 
 .publication-heading {
-  justify-content: space-between;
+  align-items: center;
+  gap: .75rem 1.25rem;
 }
 
 .publication-heading .page-title {
   margin-bottom: 0;
 }
 
-.publication-heading a {
+.scholar-link {
+  margin-inline-start: auto;
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: .25em;
@@ -96,6 +98,7 @@
   gap: .5rem;
 }
 
+.bib-download,
 .publication .pill,
 .publication .copy-citation {
   display: inline-flex;
@@ -114,11 +117,14 @@
   text-decoration: none;
 }
 
+.bib-download,
 .publication .pill-research {
   color: var(--accent);
   border-color: color-mix(in srgb, var(--accent) 24%, var(--panel));
   background: var(--soft);
 }
+
+.bib-download { min-height: 2.5rem; white-space: nowrap; }
 
 .pill-research span {
   font-size: 1.1rem;
@@ -133,6 +139,7 @@
   background: var(--soft);
 }
 
+.bib-download:is(:hover, :focus-visible),
 .publication .pill-research:is(:hover, :focus-visible) {
   background: var(--accent);
   color: var(--background);
@@ -181,6 +188,9 @@
 }
 
 @media (max-width: 42rem) {
+  .publication-heading { column-gap: .75rem; }
+  .bib-download { flex-basis: 100%; }
+
   .publication-sections {
     column-gap: 1rem;
     row-gap: .125rem;
@@ -196,7 +206,7 @@
 }
 
 @media print {
-  .publication-sections {
+  .publication-sections, .bib-download {
     display: none;
   }
 }

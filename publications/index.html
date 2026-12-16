@@ -15,7 +15,7 @@
   <link rel="icon" href="../assets/favicon.svg?v=mark-2" type="image/svg+xml">
   <script src="../assets/theme.js"></script>
   <link rel="stylesheet" href="../assets/style.css?v=polish-1">
-  <link rel="stylesheet" href="../assets/publications.css?v=polish-1">
+  <link rel="stylesheet" href="../assets/publications.css?v=bib-1">
   <script src="../assets/site.js" defer></script>
 </head>
 <body data-page="publications">
@@ -33,7 +33,15 @@
   <main class="container page-content" id="main">
     <div class="publication-heading">
       <h1 class="page-title">Publications</h1>
-      <a href="https://scholar.google.com/citations?user=jcjB-MEAAAAJ&amp;hl=en">Google Scholar</a>
+      <a class="scholar-link" href="https://scholar.google.com/citations?user=jcjB-MEAAAAJ&amp;hl=en">Google Scholar</a>
+      <a class="bib-download" href="Meysam-Rajabi-publications.bib" download="Meysam-Rajabi-publications.bib"
+         aria-describedby="bib-scope" title="5 journal articles and 3 conference contributions">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3v12m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/>
+        </svg>
+        Download all BibTeX (8)
+      </a>
+      <span id="bib-scope" class="sr-only">Includes five journal articles and three conference contributions. Manuscripts in progress are excluded.</span>
     </div>
     <nav class="publication-sections" aria-label="Publication categories">
       <a href="#journal-articles">Journal articles</a>
@@ -50,15 +58,17 @@
     <li>
       <article class="publication" id="Rajabi2026Piezoelectric">
         <h3>Piezoelectric Modulation of In-Line and Cross-Flow Vortex-Induced Vibrations of a Flexible Cylinder</h3>
-        <p class="publication-citation"><strong>Meysam Rajabi</strong>, Ersegun D. Gedikli, and Jason M. Dahl (2026). <em>Journal of Fluids and Structures</em>.</p>
+        <p class="publication-citation"><strong>Meysam Rajabi</strong>, Ersegun Deniz Gedikli, and Jason M. Dahl (2026). <em>Journal of Fluids and Structures</em>, 148, Article 104733.</p>
         <div class="publication-actions">
           <details class="pub-disclosure"><summary class="pill pill-bibtex">BibTeX</summary><div class="disclosure-content bibtex-content"><pre><code>@article{Rajabi2026Piezoelectric,
-  author = {Meysam Rajabi and Ersegun D. Gedikli and Jason M. Dahl},
+  author = {Meysam Rajabi and Ersegun Deniz Gedikli and Jason M. Dahl},
   title = {Piezoelectric Modulation of In-Line and Cross-Flow Vortex-Induced Vibrations of a Flexible Cylinder},
   year = {2026},
   journal = {Journal of Fluids and Structures},
-  url = {https://doi.org/10.1016/j.jfluidstructs.2026.104733},
-  doi = {10.1016/j.jfluidstructs.2026.104733}
+  volume = {148},
+  pages = {104733},
+  doi = {10.1016/j.jfluidstructs.2026.104733},
+  url = {https://doi.org/10.1016/j.jfluidstructs.2026.104733}
 }</code></pre></div></details>
           <a class="pill pill-doi" href="https://doi.org/10.1016/j.jfluidstructs.2026.104733">DOI</a>
           <a class="pill pill-pdf" href="https://drive.google.com/file/d/1RCqJrrfU9-Xj-N0UNRV_4Zutz8-cNb2A/view?usp=sharing">PDF</a>
@@ -71,15 +81,18 @@
     <li>
       <article class="publication" id="Rajabi2026InverseIdentification">
         <h3>Inverse identification of cylinder gap ratio from surface pressure on a stationary sensing cylinder in a side-by-side configuration</h3>
-        <p class="publication-citation"><strong>Meysam Rajabi</strong> and Ersegun D. Gedikli (2026). <em>Ocean Engineering</em>.</p>
+        <p class="publication-citation"><strong>Meysam Rajabi</strong> and Ersegun Deniz Gedikli (2026). <em>Ocean Engineering</em>, 368, Part 1, Article 127988.</p>
         <div class="publication-actions">
           <details class="pub-disclosure"><summary class="pill pill-bibtex">BibTeX</summary><div class="disclosure-content bibtex-content"><pre><code>@article{Rajabi2026InverseIdentification,
-  author = {Meysam Rajabi and Ersegun D. Gedikli},
+  author = {Meysam Rajabi and Ersegun Deniz Gedikli},
   title = {Inverse identification of cylinder gap ratio from surface pressure on a stationary sensing cylinder in a side-by-side configuration},
   year = {2026},
   journal = {Ocean Engineering},
-  url = {https://doi.org/10.1016/j.oceaneng.2026.127988},
-  doi = {10.1016/j.oceaneng.2026.127988}
+  volume = {368},
+  pages = {127988},
+  note = {Part 1},
+  doi = {10.1016/j.oceaneng.2026.127988},
+  url = {https://doi.org/10.1016/j.oceaneng.2026.127988}
 }</code></pre></div></details>
           <a class="pill pill-doi" href="https://doi.org/10.1016/j.oceaneng.2026.127988">DOI</a>
           <a class="pill pill-pdf" href="https://drive.google.com/file/d/1ekpMUVdgu1oT-b6ZGAd7TQKiPS3tCgFC/view?usp=drive_link">PDF</a>
@@ -92,18 +105,20 @@
     <li>
       <article class="publication" id="Rajabi2021CoastalBridge">
         <h3>Three-Dimensional Numerical Modeling of a Coastal Highway Bridge under Stokes Waves</h3>
-        <p class="publication-citation"><strong>Meysam Rajabi</strong>, Fahimeh Heydari, Hassan Ghassemi, Mohammad Javad Ketabdari, and Hamidreza Ghafari (2021). <em>Mathematical Problems in Engineering</em>, Article 8397326.</p>
+        <p class="publication-citation"><strong>Meysam Rajabi</strong>, Fahimeh Heydari, Hassan Ghassemi, Mohammad Javad Ketabdari, and Hamidreza Ghafari (2021). <em>Mathematical Problems in Engineering</em>, 2021(1), Article 8397326.</p>
         <div class="publication-actions">
           <details class="pub-disclosure"><summary class="pill pill-bibtex">BibTeX</summary><div class="disclosure-content bibtex-content"><pre><code>@article{Rajabi2021CoastalBridge,
   author = {Meysam Rajabi and Fahimeh Heydari and Hassan Ghassemi and Mohammad Javad Ketabdari and Hamidreza Ghafari},
-  title = {Three-Dimensional Numerical Modeling of a Coastal Highway Bridge under Stokes Waves},
+  title = {Three-Dimensional Numerical Modeling of a Coastal Highway Bridge under {Stokes} Waves},
   year = {2021},
   journal = {Mathematical Problems in Engineering},
+  volume = {2021},
+  number = {1},
   note = {Article 8397326},
-  url = {https://onlinelibrary.wiley.com/doi/full/10.1155/2021/8397326},
-  doi = {10.1155/2021/8397326}
+  doi = {10.1155/2021/8397326},
+  url = {https://doi.org/10.1155/2021/8397326}
 }</code></pre></div></details>
-          <a class="pill pill-doi" href="https://onlinelibrary.wiley.com/doi/full/10.1155/2021/8397326">DOI</a>
+          <a class="pill pill-doi" href="https://doi.org/10.1155/2021/8397326">DOI</a>
           <a class="pill pill-pdf" href="https://onlinelibrary.wiley.com/doi/epdf/10.1155/2021/8397326">PDF</a>
         </div>
         <div class="publication-panels"></div>
@@ -113,18 +128,20 @@
     <li>
       <article class="publication" id="Rajabi2021FloatingBreakwaters">
         <h3>Hydrodynamic Performance Improvement of Double-Row Floating Breakwaters by Changing the Cross-Sectional Geometry</h3>
-        <p class="publication-citation"><strong>Meysam Rajabi</strong> and Hassan Ghassemi (2021). <em>Mathematical Problems in Engineering</em>, Article 2944466.</p>
+        <p class="publication-citation"><strong>Meysam Rajabi</strong> and Hassan Ghassemi (2021). <em>Mathematical Problems in Engineering</em>, 2021(1), Article 2944466.</p>
         <div class="publication-actions">
           <details class="pub-disclosure"><summary class="pill pill-bibtex">BibTeX</summary><div class="disclosure-content bibtex-content"><pre><code>@article{Rajabi2021FloatingBreakwaters,
   author = {Meysam Rajabi and Hassan Ghassemi},
   title = {Hydrodynamic Performance Improvement of Double-Row Floating Breakwaters by Changing the Cross-Sectional Geometry},
   year = {2021},
   journal = {Mathematical Problems in Engineering},
+  volume = {2021},
+  number = {1},
   note = {Article 2944466},
-  url = {https://onlinelibrary.wiley.com/doi/full/10.1155/2021/2944466},
-  doi = {10.1155/2021/2944466}
+  doi = {10.1155/2021/2944466},
+  url = {https://doi.org/10.1155/2021/2944466}
 }</code></pre></div></details>
-          <a class="pill pill-doi" href="https://onlinelibrary.wiley.com/doi/full/10.1155/2021/2944466">DOI</a>
+          <a class="pill pill-doi" href="https://doi.org/10.1155/2021/2944466">DOI</a>
           <a class="pill pill-pdf" href="https://onlinelibrary.wiley.com/doi/epdf/10.1155/2021/2944466">PDF</a>
         </div>
         <div class="publication-panels"></div>
@@ -134,18 +151,20 @@
     <li>
       <article class="publication" id="Rajabi2021FloatingBridge">
         <h3>Homogeneous Wave Load Effects on the Connections of Main Parts of Side-Anchored Straight Floating Bridge</h3>
-        <p class="publication-citation"><strong>Meysam Rajabi</strong>, Hassan Ghassemi, and Hamidreza Ghafari (2021). <em>Mathematical Problems in Engineering</em>, Article 2855051.</p>
+        <p class="publication-citation"><strong>Meysam Rajabi</strong>, Hassan Ghassemi, and Hamidreza Ghafari (2021). <em>Mathematical Problems in Engineering</em>, 2021(1), Article 2855051.</p>
         <div class="publication-actions">
           <details class="pub-disclosure"><summary class="pill pill-bibtex">BibTeX</summary><div class="disclosure-content bibtex-content"><pre><code>@article{Rajabi2021FloatingBridge,
   author = {Meysam Rajabi and Hassan Ghassemi and Hamidreza Ghafari},
   title = {Homogeneous Wave Load Effects on the Connections of Main Parts of Side-Anchored Straight Floating Bridge},
   year = {2021},
   journal = {Mathematical Problems in Engineering},
+  volume = {2021},
+  number = {1},
   note = {Article 2855051},
-  url = {https://onlinelibrary.wiley.com/doi/full/10.1155/2021/2855051},
-  doi = {10.1155/2021/2855051}
+  doi = {10.1155/2021/2855051},
+  url = {https://doi.org/10.1155/2021/2855051}
 }</code></pre></div></details>
-          <a class="pill pill-doi" href="https://onlinelibrary.wiley.com/doi/full/10.1155/2021/2855051">DOI</a>
+          <a class="pill pill-doi" href="https://doi.org/10.1155/2021/2855051">DOI</a>
           <a class="pill pill-pdf" href="https://onlinelibrary.wiley.com/doi/epdf/10.1155/2021/2855051">PDF</a>
         </div>
         <div class="publication-panels"></div>
@@ -246,16 +265,17 @@
     <li>
       <article class="publication" id="Rajabi2023ComplexVIV">
         <h3>New insights into complex vortex-induced vibrations through 3D modeling and wake response analysis</h3>
-        <p class="publication-citation"><strong>Meysam Rajabi</strong>, Brian Mingels, Erdem Aktosun, Jason Dahl, and Ersegun Gedikli (2023). <em>Bulletin of the American Physical Society</em>.</p>
+        <p class="publication-citation"><strong>Meysam Rajabi</strong>, Brian Mingels, Erdem Aktosun, Jason M. Dahl, and Ersegun D. Gedikli (2023). <em>Bulletin of the American Physical Society</em>. APS Division of Fluid Dynamics, Abstract A38.6.</p>
         <div class="publication-actions">
           <details class="pub-disclosure"><summary class="pill pill-bibtex">BibTeX</summary><div class="disclosure-content bibtex-content"><pre><code>@misc{Rajabi2023ComplexVIV,
-  author = {Meysam Rajabi and Brian Mingels and Erdem Aktosun and Jason Dahl and Ersegun Gedikli},
-  title = {New insights into complex vortex-induced vibrations through 3D modeling and wake response analysis},
+  author = {Meysam Rajabi and Brian Mingels and Erdem Aktosun and Jason M. Dahl and Ersegun D. Gedikli},
+  title = {New insights into complex vortex-induced vibrations through {3D} modeling and wake response analysis},
   year = {2023},
-  howpublished = {Bulletin of the American Physical Society},
-  url = {https://meetings.aps.org/Meeting/DFD23/Session/A38.6}
+  howpublished = {76th Annual Meeting of the {APS} Division of Fluid Dynamics, Washington, DC},
+  note = {Abstract {A38.6}, Bulletin of the American Physical Society},
+  url = {https://meetings-archive.aps.org/dfd/2023/a38/6}
 }</code></pre></div></details>
-          <a class="pill pill-link" href="https://meetings.aps.org/Meeting/DFD23/Session/A38.6">Abstract</a>
+          <a class="pill pill-link" href="https://meetings-archive.aps.org/dfd/2023/a38/6">Abstract</a>
         </div>
         <div class="publication-panels"></div>
       </article>
@@ -264,16 +284,17 @@
     <li>
       <article class="publication" id="Mingels2023WakeModes">
         <h3>Evaluating 2D and 3D VIV Wake Modes and Forces through Forced Motion Simulations</h3>
-        <p class="publication-citation">Brian Mingels, Jason Dahl, <strong>Meysam Rajabi</strong>, Ersegun Gedikli, and Erdem Aktosun (2023). <em>Bulletin of the American Physical Society</em>.</p>
+        <p class="publication-citation">Brian Mingels, Jason M. Dahl, <strong>Meysam Rajabi</strong>, Ersegun D. Gedikli, and Erdem Aktosun (2023). <em>Bulletin of the American Physical Society</em>. APS Division of Fluid Dynamics, Abstract A38.5.</p>
         <div class="publication-actions">
           <details class="pub-disclosure"><summary class="pill pill-bibtex">BibTeX</summary><div class="disclosure-content bibtex-content"><pre><code>@misc{Mingels2023WakeModes,
-  author = {Brian Mingels and Jason Dahl and Meysam Rajabi and Ersegun Gedikli and Erdem Aktosun},
-  title = {Evaluating 2D and 3D VIV Wake Modes and Forces through Forced Motion Simulations},
+  author = {Brian Mingels and Jason M. Dahl and Meysam Rajabi and Ersegun D. Gedikli and Erdem Aktosun},
+  title = {Evaluating {2D} and {3D} {VIV} Wake Modes and Forces through Forced Motion Simulations},
   year = {2023},
-  howpublished = {Bulletin of the American Physical Society},
-  url = {https://meetings.aps.org/Meeting/DFD23/Session/A38.5}
+  howpublished = {76th Annual Meeting of the {APS} Division of Fluid Dynamics, Washington, DC},
+  note = {Abstract {A38.5}, Bulletin of the American Physical Society},
+  url = {https://meetings-archive.aps.org/dfd/2023/a38/5}
 }</code></pre></div></details>
-          <a class="pill pill-link" href="https://meetings.aps.org/Meeting/DFD23/Session/A38.5">Abstract</a>
+          <a class="pill pill-link" href="https://meetings-archive.aps.org/dfd/2023/a38/5">Abstract</a>
         </div>
         <div class="publication-panels"></div>
       </article>
@@ -282,14 +303,15 @@
     <li>
       <article class="publication" id="Rajabi2023ForcedMotion">
         <h3>2D numerical forced-motion simulations of vortex-induced vibration wakes: Toward understanding the onset of three-dimensional effects</h3>
-        <p class="publication-citation"><strong>Meysam Rajabi</strong>, Erdem Aktosun, Brian Mingels, Jason Dahl, and Ersegun Deniz (2023). <em>4th International Naval Architecture and Maritime Symposium</em>, INTNAM.</p>
+        <p class="publication-citation"><strong>Meysam Rajabi</strong>, Erdem Aktosun, Brian Mingels, Jason Dahl, and Ersegun Deniz Gedikli (2023). <em>Proceedings of the 4th International Naval Architecture and Maritime Symposium (INT-NAM 2023)</em>, Istanbul, Turkey.</p>
         <div class="publication-actions">
           <details class="pub-disclosure"><summary class="pill pill-bibtex">BibTeX</summary><div class="disclosure-content bibtex-content"><pre><code>@inproceedings{Rajabi2023ForcedMotion,
-  author = {Meysam Rajabi and Erdem Aktosun and Brian Mingels and Jason Dahl and Ersegun Deniz},
-  title = {2D numerical forced-motion simulations of vortex-induced vibration wakes: Toward understanding the onset of three-dimensional effects},
+  author = {Meysam Rajabi and Erdem Aktosun and Brian Mingels and Jason Dahl and Ersegun Deniz Gedikli},
+  title = {{2D} numerical forced-motion simulations of vortex-induced vibration wakes: Toward understanding the onset of three-dimensional effects},
   year = {2023},
-  booktitle = {4th International Naval Architecture and Maritime Symposium (INTNAM)},
-  url = {https://par.nsf.gov/biblio/10482875}
+  booktitle = {Proceedings of the 4th International Naval Architecture and Maritime Symposium ({INT-NAM} 2023)},
+  address = {Istanbul, Turkey},
+  url = {https://par.nsf.gov/servlets/purl/10482875}
 }</code></pre></div></details>
           <a class="pill pill-link" href="https://par.nsf.gov/biblio/10482875">Proceedings</a>
           <a class="pill pill-pdf" href="https://par.nsf.gov/servlets/purl/10482875">PDF</a>
