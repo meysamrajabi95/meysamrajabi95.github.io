@@ -32,9 +32,7 @@
   padding-block: .25rem;
 }
 
-.bibliography-section {
-  margin-top: 2.5rem;
-}
+.bibliography-section { margin-top: 2rem; }
 
 .bibliography-section h2 {
   margin-bottom: 0;
@@ -52,7 +50,7 @@
 
 .bibliography > li {
   margin: 0;
-  padding: 1.35rem 0 1.35rem .45rem;
+  padding: 1.125rem 0 1.125rem .45rem;
 }
 
 .bibliography > li + li {
@@ -127,7 +125,7 @@
   line-height: 1;
 }
 
-.publication :is(.pill, .copy-citation):hover,
+.publication :is(.pill, .copy-citation):is(:hover, :focus-visible),
 .publication .pill[aria-expanded="true"],
 .pub-disclosure[open] summary.pill {
   border-color: var(--active);
@@ -135,7 +133,7 @@
   background: var(--soft);
 }
 
-.publication .pill-research:hover {
+.publication .pill-research:is(:hover, :focus-visible) {
   background: var(--accent);
   color: var(--background);
 }
@@ -178,7 +176,7 @@
 }
 
 .publication:target h3,
-.publication-sections a:hover {
+.publication-sections a:is(:hover, :focus-visible) {
   color: var(--accent);
 }
 
@@ -189,7 +187,7 @@
   }
 
   .bibliography-section {
-    margin-top: 1.75rem;
+    margin-top: 1.5rem;
   }
 
   .publication-actions { gap: .4rem; }

@@ -5,8 +5,8 @@
 }
 
 .news-entry + .news-entry {
-  margin-top: 2rem;
-  padding-top: 2rem;
+  margin-top: var(--row-space);
+  padding-top: var(--row-space);
   border-top: 1px solid var(--line);
 }
 
@@ -48,7 +48,7 @@
   background: #fff;
   cursor: zoom-in;
 }
-.news-entry figure a:hover { outline: 1px solid var(--active); }
+.news-entry figure a:is(:hover, :focus-visible) img { border-color: var(--active); }
 .news-entry img {
   width: 100%;
   height: auto;

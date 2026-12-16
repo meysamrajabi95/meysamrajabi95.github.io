@@ -13,7 +13,7 @@
   border: 1px solid var(--line);
   border-radius: 12px;
   overflow: hidden;
-  padding-bottom: 1.55rem;
+  padding-bottom: 1.3rem;
 }
 .area-image {
   width: 100%;
@@ -26,7 +26,7 @@
   font-weight: 650;
   line-height: 1.35;
   letter-spacing: -.02em;
-  margin-block: 1.25rem .6rem;
+  margin-block: 1.1rem .55rem;
   font-size: 1.0625rem;
 }
 .area p { color: var(--muted); line-height: 1.6; }
@@ -38,7 +38,7 @@
 }
 
 @media (max-width: 760px) {
-  .areas { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .areas { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
   .area { display: block; grid-row: auto; }
   .area :is(h2, p) { padding-inline: 1.25rem; }
 }
