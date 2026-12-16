@@ -48,7 +48,7 @@
   left: -80%;
   top: -50%;
   height: 200%;
-  mask-image: linear-gradient(transparent 5%, black 18%, black 82%, transparent 95%);
+  mask-image: linear-gradient(transparent 4%, black 20%, black 80%, transparent 96%);
   pointer-events: none;
 }
 .wake-toggle {
@@ -75,7 +75,7 @@
   object-position: 48% center;
   border-radius: 50%;
   border: 5px solid var(--background);
-  box-shadow: 0 8px 26px rgb(10 55 75 / 10%);
+  box-shadow: 0 0 0 1px var(--line), 0 6px 22px rgb(10 55 75 / 12%);
 }
 
 .profile-links {

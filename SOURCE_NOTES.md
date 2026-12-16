@@ -94,7 +94,7 @@ On November 8, 2026, the user supplied the title “Free vibration and energy ex
 
 The portrait animation uses a two-dimensional lattice Boltzmann simulation of flow past a fixed circular cylinder at Re = 165, generated for this website. The cylinder spans 36 grid cells in a domain 22 diameters long and 12 diameters wide. The simulation uses a uniform inlet, a convective outlet, periodic transverse boundaries and a no-slip cylinder. The transverse velocity two diameters downstream gave a shedding period of about 5.05 D/U.
 
-`assets/cylinder-flow.bin` contains 16 velocity and vorticity fields from a half cycle and the starting positions of the tracers. `assets/portrait-wake.js` reflects the fields for the other half cycle, interpolates between frames and moves tracers from 36 upstream sources. The display compresses the wake progressively downstream to fit the page. The colors, playback speed and spacing are illustrative. The animation is independent of the data in the research papers.
+`assets/cylinder-flow.bin` contains 16 velocity and vorticity fields from a half cycle and the starting positions of the tracers. `assets/portrait-wake.js` reflects the fields for the other half cycle and moves tracers from 60 upstream sources. The 36 inner sources show the shedding vortices. The 24 outer sources trace the flow around the wake. The display interpolates tracer positions between simulation steps and compresses the downstream view to fit the available space. The colors, playback speed and spacing are illustrative. The animation is independent of the data in the research papers.
 
 ## Style revision
 
