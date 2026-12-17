@@ -20,10 +20,15 @@
   margin-bottom: .65rem;
 }
 
-.role { color: var(--accent); font-size: 1.05rem; font-weight: 600; line-height: 1.45; letter-spacing: -.015em; }
+.role { color: var(--highlight); font-size: 1.05rem; font-weight: 600; line-height: 1.45; letter-spacing: -.015em; }
 .university { margin-top: .22rem; font-size: 1rem; color: var(--muted); }
 .intro-copy { container-type: inline-size; align-self: start; margin-top: 1.3rem; font-size: 1.055rem; line-height: 1.78; }
 .intro-copy p a { font-weight: 550; }
+.intro-copy p a, .service p a {
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--accent) 45%, transparent);
+}
+.intro-copy p a:is(:hover, :focus-visible), .service p a:is(:hover, :focus-visible) { text-decoration-color: currentColor; }
 .portrait {
   grid-column: 2;
   grid-row: 1 / 3;
@@ -142,13 +147,14 @@
 .work-link:is(:hover, :focus-visible) strong { text-decoration: underline; text-decoration-color: var(--active); }
 
 .background-grid, .service { padding-block: var(--section-space); border-top: 1px solid var(--line); }
-.background-grid p { color: var(--muted); margin-top: .3rem; }
+.background-grid p { margin-top: .3rem; }
+.education-list p { color: var(--muted); }
 .education-list { list-style: none; padding: 0; margin: 0; }
 .education-list li { position: relative; padding: 0 0 1.25rem 1.5rem; }
 .education-list li:last-child { padding-bottom: 0; }
-.education-list li::before { content: ''; background: var(--active); width: 9px; height: 9px; position: absolute; left: 0; top: .48rem; border-radius: 50%; }
+.education-list li::before { content: ''; background: var(--highlight); width: 9px; height: 9px; position: absolute; left: 0; top: .48rem; border-radius: 50%; }
 .education-list li:not(:last-child)::after { content: ''; position: absolute; inset: 1.35rem auto -.1rem 4px; width: 1px; background: var(--line); }
-.education-list span { color: var(--accent); font-weight: 600; font-size: .875rem; display: block; margin-bottom: .12rem; }
+.education-list span { color: var(--highlight); font-weight: 600; font-size: .875rem; display: block; margin-bottom: .12rem; }
 .method + .method { margin-top: 1.4rem; }
 .service h2 { margin-bottom: .7rem; }
 .contact { background: var(--soft); border-top: 1px solid var(--line); }

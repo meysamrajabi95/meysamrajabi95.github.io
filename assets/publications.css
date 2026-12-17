@@ -61,7 +61,7 @@
 }
 
 .bibliography > li::marker {
-  color: var(--muted);
+  color: var(--highlight);
   font-variant-numeric: tabular-nums;
 }
 
@@ -85,7 +85,7 @@
   margin-inline-start: .25rem;
   padding: .05rem .45rem;
   background: var(--soft);
-  color: var(--muted);
+  color: var(--highlight);
   border-radius: 4px;
   font-size: .75rem;
   font-weight: 550;

@@ -33,7 +33,7 @@
   border-bottom: 1px solid var(--line);
 }
 .study-case { color: var(--muted); font-size: .88rem; align-items: center; }
-.study-case span { display: flex; align-items: center; gap: .7rem; color: var(--accent); }
+.study-case span { display: flex; align-items: center; gap: .7rem; color: var(--highlight); }
 .study-case span::after { content: ""; width: 2rem; height: 1px; background: currentColor; }
 .study-story h2 { margin: .55rem 0 1rem; }
 .study-story strong { color: var(--heading); font-weight: 600; }

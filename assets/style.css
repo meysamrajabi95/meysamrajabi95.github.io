@@ -5,14 +5,16 @@
   color-scheme: light;
   --background: #fff;
   --header: #fff;
-  --heading: #102f46;
-  --text: #304757;
-  --muted: #526a79;
-  --accent: #006e77;
-  --active: #008891;
-  --line: #dce6ea;
+  --heading: #211e1b;
+  --text: #36332f;
+  --muted: #655f58;
+  --accent: #006448;
+  --active: #18805e;
+  --highlight: #a14329;
+  --line: #e6e2db;
   --panel: #fff;
-  --soft: #f2f8f9;
+  --soft: #f8f7f3;
+  color: var(--text);
 }
 
 :root {
@@ -23,16 +25,17 @@
 
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --background: #0f202b;
-  --header: #0f202b;
-  --heading: #f3f8fa;
-  --text: #d7e3e7;
-  --muted: #adc1ca;
-  --accent: #74d8d4;
-  --active: #68cac9;
-  --line: #304653;
-  --panel: #162d39;
-  --soft: #142a36;
+  --background: #181918;
+  --header: #181918;
+  --heading: #fffaf2;
+  --text: #e6e3dc;
+  --muted: #bfbab1;
+  --accent: #80dbb6;
+  --active: #68c79f;
+  --highlight: #ffab87;
+  --line: #41423e;
+  --panel: #212320;
+  --soft: #252622;
 }
 
 * { box-sizing: border-box; }
@@ -76,7 +79,7 @@ main p:not([class], .education-list p, .contact p, .feedback-intro p, .figure-vi
 }
 ul { margin: .7rem 0; padding-left: 1.25rem; }
 li::marker { color: var(--accent); }
-::selection { background: #c1efeb; color: #082131; }
+::selection { background: #ccebdc; color: #16261d; }
 .container { max-width: 1200px; padding-inline: 48px; margin-inline: auto; }
 .skip-link { position: fixed; top: -100px; left: 16px; z-index: 100; padding: 8px 14px; background: var(--panel); }
 .skip-link:focus { top: 10px; }
@@ -209,13 +212,12 @@ li::marker { color: var(--accent); }
 }
 .research-figure img, .research-figure .figure-link { width: 100%; object-fit: contain; }
 figcaption { font-size: .875rem; line-height: 1.6; color: var(--muted); margin-top: .85rem; }
-.research-figure figcaption { color: #526470; }
-.research-figure figcaption a { color: #006570; white-space: nowrap; }
+.research-figure figcaption a { color: var(--accent); white-space: nowrap; }
 .research-area .research-note { font-size: .93rem; color: var(--muted); margin-top: 1.5rem; }
 .research-paper-links { display: flex; flex-wrap: wrap; gap: .35rem 1.25rem; margin-top: 1rem; font-size: .94rem; }
 .animation-figure { align-self: center; }
-.research-animation summary { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 12px; color: #253c49; font-size: .9rem; align-items: center; }
-.research-animation summary span { color: #006570; white-space: nowrap; }
+.research-animation summary { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 12px; color: var(--heading); font-size: .9rem; align-items: center; }
+.research-animation summary span { color: var(--accent); white-space: nowrap; }
 .research-animation img { max-width: 311px; margin: 12px auto 0; }
 .research-animation[open] .animation-show, .research-animation:not([open]) .animation-hide { display: none; }
 .sensing-figure img { max-height: 370px; }
@@ -227,7 +229,7 @@ figcaption { font-size: .875rem; line-height: 1.6; color: var(--muted); margin-t
   gap: var(--row-space) clamp(2rem, 4vw, 3.5rem);
   align-items: center;
 }
-.course-label { color: var(--accent); font-size: .925rem; font-weight: 600; }
+.course-label { color: var(--highlight); font-size: .925rem; font-weight: 600; }
 .lab-course h2 { margin: .35rem 0; }
 .lab-role { color: var(--muted); font-size: .93rem; text-wrap: balance; }
 .lab-copy strong { font-weight: 650; color: var(--heading); white-space: nowrap; }
@@ -349,7 +351,7 @@ figcaption { font-size: .875rem; line-height: 1.6; color: var(--muted); margin-t
 }
 @media print {
   body { display: block; min-height: 0; }
-  :root, :root[data-theme="dark"] { --background: white; --text: #111; --heading: #111; --muted: #555; --line: #ddd; --soft: white; --accent: #111; }
+  :root, :root[data-theme="dark"] { --background: white; --text: #111; --heading: #111; --muted: #555; --line: #ddd; --soft: white; --accent: #111; --highlight: #111; }
   .site-header, .site-footer, .copy-citation { display: none; }
   .container { padding: 0; }
   .page-content { padding-block: 0; }

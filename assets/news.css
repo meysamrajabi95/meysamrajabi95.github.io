@@ -25,7 +25,7 @@
   font-size: .9rem;
   line-height: 1.5;
 }
-.news-byline time { color: var(--accent); font-weight: 550; }
+.news-byline time { color: var(--highlight); font-weight: 550; }
 .news-byline span { border-left: 1px solid var(--line); padding-left: .8rem; }
 
 .news-links { column-gap: 1.5rem; }
